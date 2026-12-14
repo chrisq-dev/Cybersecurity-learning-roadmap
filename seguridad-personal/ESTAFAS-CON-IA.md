@@ -113,6 +113,18 @@ Qué hacer:
 - no pagues multas o bancos desde QR pegados en la calle;
 - si es algo importante, entra por la app oficial.
 
+### Practica: revisa un QR sin abrirlo
+
+Antes de escanear un QR real, practica con uno ficticio:
+
+1. Abre la [práctica de Analiza](https://www.ciberayuda.es/analiza/#demo-qr-paquete) y elige «Usar un SMS de paquete ficticio».
+2. Pulsa «Leer QR» y busca el nombre del sitio al que apunta, sin abrir la dirección.
+3. En una situación real, si se trata de un pago o una multa, verifica el aviso desde la aplicación o la web oficial.
+
+La práctica es gratuita y la lectura se hace en tu navegador. Leer el destino ayuda a entender el QR, pero no es un veredicto de seguridad: ante la duda, entra siempre por la app oficial.
+
+*Ejercicio aportado por [CiberAyuda](https://www.ciberayuda.es/).*
+
 ## Estafas de inversión y cripto
 
 El FBI IC3 reportó que en 2025 las pérdidas reportadas superaron los 20 mil millones de dólares, con fraude de inversión como una de las categorías de mayor pérdida y con quejas etiquetadas como relacionadas con IA. Toma estas cifras como reportes recibidos, no como medición total del daño real.
