@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { FaArrowRight } from 'react-icons/fa';
+import { FaArrowRight, FaGithub, FaLinkedinIn } from 'react-icons/fa';
 import Reveal from '../../components/Reveal';
 import CountUp from '../../components/CountUp';
 import { getContentStructure } from '../../lib/markdown';
@@ -8,6 +8,7 @@ import { ROADMAP_STEPS } from '../../lib/roadmap';
 
 const BASE_URL = 'https://cbsdev.lat';
 const GITHUB_PROFILE = 'https://github.com/chrisq-dev';
+const LINKEDIN_PROFILE = 'https://www.linkedin.com/in/chrisqdev/';
 const REPO_URL = 'https://github.com/chrisq-dev/Cybersecurity-learning-roadmap';
 const SOCIAL_IMAGE = '/og-mapa-ciberseguridad.png';
 const META_TITLE = 'Acerca de Christian Quiñones';
@@ -61,7 +62,7 @@ export default function AboutPage() {
       jobTitle: 'Desarrollador backend',
       description: 'Desarrollador backend y estudiante de ciberseguridad, creador de cbsdev.lat.',
       url: `${BASE_URL}/acerca-de`,
-      sameAs: [GITHUB_PROFILE],
+      sameAs: [GITHUB_PROFILE, LINKEDIN_PROFILE],
     },
   };
 
@@ -225,14 +226,26 @@ export default function AboutPage() {
               </p>
             </blockquote>
 
-            <a
-              href={GITHUB_PROFILE}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="about-github-link"
-            >
-              Encuéntrame en GitHub <span aria-hidden="true">↗</span>
-            </a>
+            <div className="about-profile-links">
+              <a
+                href={GITHUB_PROFILE}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="about-profile-link"
+              >
+                <FaGithub size={14} aria-hidden="true" />
+                Encuéntrame en GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                href={LINKEDIN_PROFILE}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="about-profile-link"
+              >
+                <FaLinkedinIn size={14} aria-hidden="true" />
+                Conectar en LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

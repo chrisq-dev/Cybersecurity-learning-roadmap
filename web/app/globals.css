@@ -2328,11 +2328,17 @@ blockquote p + p {
   line-height: 1.65;
 }
 
-.about-github-link {
+.about-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.25rem;
+  margin-top: 0.1rem;
+}
+
+.about-profile-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  margin-top: 0.1rem;
+  gap: 0.45rem;
   padding-bottom: 0.28rem;
   border-bottom: 2px solid var(--accent);
   color: var(--text-main);
@@ -2342,14 +2348,13 @@ blockquote p + p {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
-  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), gap var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
 
-.about-github-link:hover {
+.about-profile-link:hover {
   background: var(--accent);
   color: var(--accent-ink);
   border-color: var(--accent);
-  gap: 0.6rem;
 }
 
 .about-card-grid {
