@@ -15,6 +15,7 @@ export default function SiteFooter() {
         <nav className="footer-links" aria-label="Enlaces del pie de página">
           <Link href="/guias">Guías</Link>
           <Link href="/rutas">Rutas</Link>
+          <Link href="/acerca-de">Acerca de</Link>
           <a href={`${REPO_URL}/blob/main/LICENSE`}>Código MIT</a>
           <a href={`${REPO_URL}/blob/main/LICENSE-CONTENT`}>Contenido CC BY-SA 4.0</a>
           <a href={`${REPO_URL}/blob/main/SECURITY.md`}>Seguridad</a>

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { FaBookOpen, FaMoon, FaSun, FaRoute } from 'react-icons/fa';
+import { FaBookOpen, FaMoon, FaSun, FaRoute, FaUser } from 'react-icons/fa';
 import { useHideOnScroll } from '../hooks/useHideOnScroll';
 
 export default function TopNav() {
@@ -38,6 +38,11 @@ export default function TopNav() {
           <Link href="/rutas" className="nav-pill nav-hover" aria-label="Rutas temáticas">
             <FaRoute size={13} aria-hidden="true" />
             <span className="hide-on-mobile">Rutas</span>
+          </Link>
+
+          <Link href="/acerca-de" className="nav-pill nav-hover" aria-label="Acerca de Christian Quiñones">
+            <FaUser size={13} aria-hidden="true" />
+            <span className="hide-on-mobile">Acerca</span>
           </Link>
 
           <button

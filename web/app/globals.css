@@ -2227,6 +2227,295 @@ blockquote p + p {
   gap: 0.65rem;
 }
 
+/* ── About page ─────────────────────────────────── */
+.about-page {
+  padding: 0 0 2rem;
+}
+
+.about-hero {
+  margin-bottom: 3rem;
+  overflow: hidden;
+}
+
+.about-section {
+  max-width: 1000px;
+  margin: 0 auto 4.5rem;
+}
+
+.about-section-head {
+  margin-bottom: 1.5rem;
+}
+
+.about-section-head h2 {
+  margin: 0;
+}
+
+.about-bio-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.72fr) minmax(0, 1.6fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.about-monogram-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background-color: var(--bg-card);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.4px);
+  background-size: 18px 18px;
+  padding: 1.6rem 1.4rem 1.3rem;
+  box-shadow: 0 10px 30px var(--border-glow);
+}
+
+.about-monogram {
+  display: inline-block;
+  align-self: center;
+  margin: 0.4rem 0 1.5rem;
+  padding: 0 0.12em;
+  color: var(--text-main);
+  font-family: var(--font-display), ui-monospace, monospace;
+  font-variation-settings: "ROND" 100;
+  font-size: clamp(4.5rem, 9vw, 6.4rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  background: linear-gradient(transparent 68%, var(--accent) 68% 93%, transparent 93%);
+}
+
+.about-monogram-caption {
+  margin: auto 0 0;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  line-height: 1.65;
+  text-transform: uppercase;
+}
+
+.about-bio-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.about-bio-copy > p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.about-bio-copy > p:first-child {
+  color: var(--text-main);
+  font-size: 1.08rem;
+}
+
+.about-quote {
+  margin: 0.35rem 0 0.15rem;
+  padding: 1.1rem 1.35rem;
+}
+
+.about-quote p {
+  margin: 0;
+  color: var(--text-main);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.about-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.1rem;
+  padding-bottom: 0.28rem;
+  border-bottom: 2px solid var(--accent);
+  color: var(--text-main);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), gap var(--transition-fast);
+}
+
+.about-github-link:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  gap: 0.6rem;
+}
+
+.about-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.about-card-reveal {
+  display: flex;
+}
+
+.about-card-reveal > .about-card {
+  flex: 1;
+}
+
+.about-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.35rem 1.4rem 1.45rem;
+}
+
+.about-card .area-index {
+  align-self: flex-start;
+  margin-bottom: 1.05rem;
+}
+
+.about-card:hover .area-index {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.about-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.1rem;
+  line-height: 1.25;
+}
+
+.about-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.about-card p a {
+  color: var(--text-main);
+  font-weight: 500;
+  text-decoration-color: var(--border-color);
+}
+
+.about-card p a:hover {
+  text-decoration-color: var(--accent);
+}
+
+.about-contribute {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.4rem 2.5rem 2.2rem;
+  border-radius: 28px;
+  background: var(--bg-inverse);
+  color: var(--text-inverse);
+  overflow: hidden;
+  box-shadow: 0 18px 44px var(--border-glow);
+}
+
+.about-contribute::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, currentColor 1px, transparent 1.4px);
+  background-size: 20px 20px;
+  opacity: 0.16;
+  -webkit-mask-image: radial-gradient(ellipse 70% 95% at 100% 0%, #000 0%, transparent 72%);
+  mask-image: radial-gradient(ellipse 70% 95% at 100% 0%, #000 0%, transparent 72%);
+  pointer-events: none;
+}
+
+.about-contribute-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 660px;
+}
+
+.about-contribute .section-kicker {
+  margin-bottom: 0.85rem;
+  color: var(--text-inverse);
+  color: color-mix(in srgb, var(--text-inverse) 72%, transparent);
+}
+
+.about-contribute h2 {
+  margin: 0 0 0.9rem;
+  color: var(--text-inverse);
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.about-contribute-copy > p:not(.section-kicker) {
+  margin: 0 0 1.55rem;
+  color: var(--text-inverse);
+  color: color-mix(in srgb, var(--text-inverse) 80%, transparent);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.about-contribute-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.7rem;
+}
+
+.about-contribute .cta-btn-primary:hover {
+  border-color: var(--text-inverse);
+  background: var(--text-inverse);
+  color: var(--bg-inverse);
+}
+
+.about-contribute .cta-btn-secondary {
+  border-color: currentColor;
+  background: transparent;
+  color: var(--text-inverse);
+}
+
+.about-contribute .cta-btn-secondary:hover {
+  border-color: var(--text-inverse);
+  background: var(--text-inverse);
+  color: var(--bg-inverse);
+}
+
+.about-contribute-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--text-inverse);
+  border-top-color: color-mix(in srgb, var(--text-inverse) 18%, transparent);
+}
+
+.about-contribute-links a {
+  color: var(--text-inverse);
+  color: color-mix(in srgb, var(--text-inverse) 78%, transparent);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.about-contribute-links a:hover {
+  color: var(--text-inverse);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.about-contribute a:focus-visible {
+  outline-color: var(--text-inverse);
+}
+
 /* ── Footer ─────────────────────────────────────── */
 .site-footer {
   border-top: 1px solid var(--border-color);
@@ -2453,6 +2742,18 @@ blockquote p + p {
   .routes-header,
   .guides-header { margin-bottom: 2rem; }
 
+  .about-hero { margin-bottom: 2.25rem; }
+  .about-section { margin-bottom: 3.25rem; }
+  .about-bio-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .about-monogram-card { max-width: 340px; }
+  .about-contribute {
+    padding: 1.8rem 1.4rem 1.6rem;
+    border-radius: 22px;
+  }
+
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
@@ -2493,7 +2794,9 @@ blockquote p + p {
   }
 
   .hero-actions .cta-btn-primary,
-  .hero-actions .cta-btn-secondary {
+  .hero-actions .cta-btn-secondary,
+  .about-contribute-actions .cta-btn-primary,
+  .about-contribute-actions .cta-btn-secondary {
     flex: 1 1 100%;
   }
 
