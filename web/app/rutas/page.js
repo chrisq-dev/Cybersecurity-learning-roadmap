@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ROADMAP_STEPS } from "../../lib/roadmap";
+import Reveal from "../../components/Reveal";
 
 export const metadata = {
   title: "Rutas temáticas",
@@ -245,42 +246,52 @@ export default function RoutesPage() {
   return (
     <div className="routes-page">
       <header className="routes-header">
+        <p className="section-kicker">
+          <span className="kicker-index" aria-hidden="true">{String(routes.length).padStart(2, '0')}</span>
+          Rutas por interés
+        </p>
         <h1 className="serif-title">Rutas temáticas</h1>
         <p>Estas rutas organizan lecturas; no son cursos, laboratorios ni secuencias obligatorias. Elige la que corresponda a lo que quieres comprender.</p>
       </header>
       <div className="routes-grid">
-        {routes.map((route) => (
-          <section className="route-sequence" key={route.title}>
-            <p className="route-audience">{route.audience}</p>
-            <h2>{route.title}</h2>
-            <p>{route.description}</p>
-            <ol>
-              {route.items.map(([label, href]) => (
-                <li key={href}><Link href={href}>{label}</Link></li>
-              ))}
-            </ol>
-          </section>
+        {routes.map((route, index) => (
+          <Reveal key={route.title} className="route-reveal" delay={(index % 3) * 80}>
+            <section className="route-sequence">
+              <p className="route-audience">{route.audience}</p>
+              <h2>{route.title}</h2>
+              <p>{route.description}</p>
+              <ol>
+                {route.items.map(([label, href]) => (
+                  <li key={href}><Link href={href}>{label}</Link></li>
+                ))}
+              </ol>
+            </section>
+          </Reveal>
         ))}
       </div>
 
       <section className="linear-route" id="ruta-lineal" aria-labelledby="linear-route-title">
-        <p className="route-audience">Secuencia lineal</p>
-        <h2 id="linear-route-title">Ruta de estudio recomendada</h2>
-        <p>
-          Si prefieres un orden general antes de elegir una especialidad, recorre estos doce
-          pasos. Cada uno enlaza a la guía de entrada del tema.
-        </p>
+        <Reveal>
+          <p className="route-audience">Secuencia lineal</p>
+          <h2 id="linear-route-title">Ruta de estudio recomendada</h2>
+          <p className="linear-route-intro">
+            Si prefieres un orden general antes de elegir una especialidad, recorre estos doce
+            pasos. Cada uno enlaza a la guía de entrada del tema.
+          </p>
+        </Reveal>
         <div className="roadmap-strip">
           {ROADMAP_STEPS.map((step, index) => (
-            <div key={step.num} className="roadmap-item">
-              <Link href={step.href} className="roadmap-step">
-                <span className="roadmap-step-num">{step.num}</span>
-                <span className="roadmap-step-label">{step.label}</span>
-              </Link>
-              {index < ROADMAP_STEPS.length - 1 && (
-                <span className="roadmap-arrow" aria-hidden="true">→</span>
-              )}
-            </div>
+            <Reveal key={step.num} className="roadmap-reveal" delay={(index % 6) * 50}>
+              <div className="roadmap-item">
+                <Link href={step.href} className="roadmap-step">
+                  <span className="roadmap-step-num">{step.num}</span>
+                  <span className="roadmap-step-label">{step.label}</span>
+                </Link>
+                {index < ROADMAP_STEPS.length - 1 && (
+                  <span className="roadmap-arrow" aria-hidden="true">→</span>
+                )}
+              </div>
+            </Reveal>
           ))}
         </div>
       </section>

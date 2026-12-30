@@ -6,20 +6,16 @@ export default function Pagination({ prevPage, nextPage }) {
   return (
     <div className="pagination-grid">
       {prevPage ? (
-        <Link href={`/${prevPage.slug.join('/')}`} className="book-card" style={{ textDecoration: 'none', display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
-          <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.5rem' }}>
-            ← Anterior
-          </span>
-          <p style={{ margin: 0, color: 'var(--text-main)', fontSize: '1.1rem' }}>{prevPage.title}</p>
+        <Link href={`/${prevPage.slug.join('/')}`} className="book-card pagination-card pagination-prev">
+          <span className="pagination-direction">← Anterior</span>
+          <p className="pagination-title">{prevPage.title}</p>
         </Link>
       ) : <div />}
 
       {nextPage ? (
-        <Link href={`/${nextPage.slug.join('/')}`} className="book-card" style={{ textDecoration: 'none', display: 'flex', flexDirection: 'column', alignItems: 'flex-end', textAlign: 'right' }}>
-          <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.5rem' }}>
-            Siguiente →
-          </span>
-          <p style={{ margin: 0, color: 'var(--text-main)', fontSize: '1.1rem' }}>{nextPage.title}</p>
+        <Link href={`/${nextPage.slug.join('/')}`} className="book-card pagination-card pagination-next">
+          <span className="pagination-direction">Siguiente →</span>
+          <p className="pagination-title">{nextPage.title}</p>
         </Link>
       ) : <div />}
     </div>

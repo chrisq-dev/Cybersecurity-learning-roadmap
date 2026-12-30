@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Fira_Code, Instrument_Serif, Manrope } from "next/font/google";
+import { Doto, Geist, Geist_Mono } from "next/font/google";
 import TopNav from '../components/TopNav';
 import ReadingProgress from '../components/ReadingProgress';
 import SiteFooter from '../components/SiteFooter';
@@ -9,23 +9,21 @@ const SITE_TITLE = "Mapa abierto de ciberseguridad en español";
 const SITE_DESCRIPTION = "Colección abierta de explicaciones y recursos para consultar fundamentos, conectar conceptos y explorar la ciberseguridad en español.";
 const SOCIAL_IMAGE = "/og-mapa-ciberseguridad.png";
 
-const instrumentSerif = Instrument_Serif({
+const doto = Doto({
   subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-serif",
+  axes: ["ROND"],
+  variable: "--font-display",
   display: "swap",
 });
 
-const manrope = Manrope({
+const geist = Geist({
   subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
 
-const firaCode = Fira_Code({
+const geistMono = Geist_Mono({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
   variable: "--font-mono",
   display: "swap",
 });
@@ -82,6 +80,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   const themeScript = `
     (function () {
+      document.documentElement.classList.add('js');
       try {
         var storedTheme = window.localStorage.getItem('theme');
         var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -94,7 +93,7 @@ export default function RootLayout({ children }) {
   `;
 
   return (
-    <html lang="es" suppressHydrationWarning className={`${instrumentSerif.variable} ${manrope.variable} ${firaCode.variable}`}>
+    <html lang="es" suppressHydrationWarning data-scroll-behavior="smooth" className={`${doto.variable} ${geist.variable} ${geistMono.variable}`}>
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <a className="skip-link" href="#main-content">Saltar al contenido</a>

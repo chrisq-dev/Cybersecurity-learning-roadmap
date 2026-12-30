@@ -131,34 +131,34 @@ export default async function Page({ params }) {
   const officialSources = data.meta?.official_sources || OFFICIAL_SOURCES[folder] || OFFICIAL_SOURCES.default;
 
   return (
-    <article className="markdown-reader" style={{ paddingBottom: '5rem' }}>
+    <article className="markdown-reader">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
-      <header style={{ marginBottom: '3rem' }}>
-        <Link href="/" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+      <header className="guide-header">
+        <Link href="/" className="back-link">
           ← Volver al inicio
         </Link>
-        <h1 className="serif-title guide-title" style={{ marginTop: '1.5rem', marginBottom: '0.5rem' }}>
+        <h1 className="serif-title guide-title">
           {data.title}
         </h1>
         <div className="guide-meta" aria-label="Información editorial">
           {levelLabel && <span className="guide-meta-badge">{levelLabel}</span>}
           {typeLabel && <span className="guide-meta-badge">{typeLabel}</span>}
           {updatedDate && (
-            <span>
+            <span className="guide-meta-date">
               {data.meta?.reviewed ? "Revisado" : "Actualizado"}: {updatedDate}
             </span>
           )}
           {data.meta?.reviewed_against && (
-            <span>Contrastado con: {data.meta.reviewed_against}</span>
+            <span className="guide-meta-date">Contrastado con: {data.meta.reviewed_against}</span>
           )}
         </div>
       </header>
 
       <div className="content-layout">
-        <div style={{ flex: 1, minWidth: 0 }}>
+        <div className="content-main">
           <MarkdownRenderer
             content={data.content}
             basePath={resolvedParams.slug.length > 1 ? resolvedParams.slug.slice(0, -1).join('/') : ''}

@@ -14,6 +14,10 @@ const errors = [];
 const warnings = [];
 const today = new Date().toISOString().slice(0, 10);
 
+function toPosix(relativePath) {
+  return relativePath.split(path.sep).join("/");
+}
+
 function isValidDate(value) {
   const text = String(value);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(text)) return false;
@@ -43,9 +47,9 @@ const seenTitles = new Map();
 const seenSlugs = new Map();
 
 for (const file of files) {
-  const relative = path.relative(ROOT, file);
-  if (relative.includes(path.sep)) {
-    const folder = relative.split(path.sep)[0];
+  const relative = toPosix(path.relative(ROOT, file));
+  if (relative.includes("/")) {
+    const folder = relative.split("/")[0];
     if (!CONTENT_FOLDERS.includes(folder)) {
       errors.push(`${relative}: la carpeta no está registrada en PAGE_ORDER`);
     } else if (!registeredFiles.has(relative)) {
@@ -55,7 +59,7 @@ for (const file of files) {
   const raw = fs.readFileSync(file, "utf8");
   const { data, content } = parseFrontmatter(raw);
   const slug = relative.replace(/\.md$/i, "").toLowerCase();
-  const folder = relative.includes(path.sep) ? relative.split(path.sep)[0] : "default";
+  const folder = relative.includes("/") ? relative.split("/")[0] : "default";
   if (!OFFICIAL_SOURCES[folder]) errors.push(`${relative}: no tiene colección de fuentes oficiales`);
 
   for (const field of ["title", "level", "content_type", "updated"]) {
@@ -126,7 +130,12 @@ for (const [collection, sources] of Object.entries(OFFICIAL_SOURCES)) {
 }
 
 const dockerfile = fs.readFileSync(path.join(ROOT, "Dockerfile"), "utf8");
-const publishedFolders = new Set(files.map((file) => path.relative(ROOT, file)).filter((relative) => relative.includes(path.sep)).map((relative) => relative.split(path.sep)[0]));
+const publishedFolders = new Set(
+  files
+    .map((file) => toPosix(path.relative(ROOT, file)))
+    .filter((relative) => relative.includes("/"))
+    .map((relative) => relative.split("/")[0])
+);
 for (const folder of publishedFolders) {
   if (!dockerfile.includes(`/app/${folder} /app/${folder}`)) errors.push(`Dockerfile: falta copiar la categoría ${folder}`);
 }

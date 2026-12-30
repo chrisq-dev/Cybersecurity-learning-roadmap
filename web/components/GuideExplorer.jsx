@@ -200,11 +200,14 @@ export default function GuideExplorer({ pages, areas, initialQuery = '' }) {
       {activeError && <p className="guide-error" role="alert">{activeError}</p>}
 
       {showInitialGroups &&
-        groupedAreas.map((currentArea) => (
+        groupedAreas.map((currentArea, areaIndex) => (
           <section className="guide-area" key={currentArea.id} aria-labelledby={`area-${currentArea.id}`}>
             <div className="guide-area-header">
               <div>
-                <p className="section-kicker">{currentArea.count} {currentArea.count === 1 ? 'guía' : 'guías'}</p>
+                <p className="section-kicker">
+                  <span className="kicker-index" aria-hidden="true">{String(areaIndex + 1).padStart(2, '0')}</span>
+                  {currentArea.count} {currentArea.count === 1 ? 'guía' : 'guías'}
+                </p>
                 <h2 id={`area-${currentArea.id}`}>{currentArea.title}</h2>
               </div>
               <p>{currentArea.description}</p>
@@ -229,7 +232,11 @@ export default function GuideExplorer({ pages, areas, initialQuery = '' }) {
         ))}
 
       {trimmedQuery && results.length > 0 && (
-        <div className="guide-results" aria-label="Resultados de búsqueda">
+        <div className="guide-results" aria-label="Resultados de búsqueda" aria-busy={pending}>
+          <p className="section-kicker guide-results-kicker">
+            <span className="kicker-index" aria-hidden="true">{String(total).padStart(2, '0')}</span>
+            {total === 1 ? 'Coincidencia' : 'Coincidencias'}
+          </p>
           <div className="guide-grid">
             {results.map((page) => (
               <GuideCard page={page} key={page.slug} />

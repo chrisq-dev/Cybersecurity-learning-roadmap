@@ -12,29 +12,11 @@ export default function Error({ error, reset }) {
   }, [error])
 
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      minHeight: '50vh',
-      gap: '1rem',
-      fontFamily: 'inherit',
-    }}>
-      <p style={{ color: 'var(--color-text-secondary, #888)' }}>
-        Algo salió mal. Intenta de nuevo.
-      </p>
-      <button
-        onClick={reset}
-        style={{
-          padding: '0.5rem 1.25rem',
-          borderRadius: '6px',
-          border: '1px solid var(--color-border, #333)',
-          background: 'transparent',
-          cursor: 'pointer',
-          color: 'inherit',
-        }}
-      >
+    <div className="error-state">
+      <p className="section-kicker">Error inesperado</p>
+      <h1 className="serif-title error-state-title">Algo salió mal</h1>
+      <p className="error-state-text">Intenta de nuevo en unos segundos.</p>
+      <button type="button" onClick={reset} className="cta-btn-primary error-state-btn">
         Reintentar
       </button>
     </div>

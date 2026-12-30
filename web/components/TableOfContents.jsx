@@ -1,16 +1,16 @@
 'use client';
 
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { createHeadingId } from '../lib/headings';
 
 export default function TableOfContents({ content }) {
   const headings = useMemo(() => {
-    const lines = content.split('\n');
+    const lines = content.split(/\r?\n/);
     const extractedHeadings = [];
     const headingCounts = new Map();
 
-    lines.forEach(line => {
-      const match = line.match(/^(#{2,3})\s+(.+)$/);
+    lines.forEach((line) => {
+      const match = line.match(/^(#{2,3})\s+(.+?)\s*$/);
       if (match) {
         const level = match[1].length;
         const text = match[2];
@@ -21,36 +21,73 @@ export default function TableOfContents({ content }) {
     return extractedHeadings;
   }, [content]);
 
+  const [activeId, setActiveId] = useState('');
+
+  useEffect(() => {
+    if (headings.length === 0) return undefined;
+
+    let frame = 0;
+
+    function update() {
+      frame = 0;
+      let current = headings[0].id;
+
+      for (const heading of headings) {
+        const element = document.getElementById(heading.id);
+        if (!element) continue;
+        if (element.getBoundingClientRect().top <= 140) current = heading.id;
+        else break;
+      }
+
+      setActiveId((previous) => (previous === current ? previous : current));
+    }
+
+    function onScroll() {
+      if (frame) return;
+      frame = window.requestAnimationFrame(update);
+    }
+
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, [headings]);
+
   if (headings.length === 0) return null;
 
   return (
-    <div className="toc-container" style={{
-      position: 'sticky',
-      top: '2rem',
-      maxHeight: 'calc(100vh - 4rem)',
-      overflowY: 'auto',
-      paddingLeft: '2rem',
-      borderLeft: '1px solid var(--border-color)',
-      minWidth: '250px'
-    }}>
-      <p style={{ fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-dark)', margin: '0 0 1rem' }}>
-        En esta página
-      </p>
-      <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-        {headings.map((h, i) => (
-          <li key={i} style={{ 
-            marginBottom: '0.6rem',
-            paddingLeft: h.level === 3 ? '1rem' : '0',
-            fontSize: '0.9rem'
-          }}>
-            <a href={`#${h.id}`} style={{ color: 'var(--text-muted)', textDecoration: 'none', transition: 'color 0.2s' }}
-               onMouseEnter={(e) => e.target.style.color = 'var(--text-main)'}
-               onMouseLeave={(e) => e.target.style.color = 'var(--text-muted)'}>
-              {h.text}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <aside className="toc-container">
+      <nav className="toc" aria-label="En esta página">
+        <p className="toc-title">En esta página</p>
+        <ol className="toc-list">
+          {headings.map((heading, index) => {
+            const isActive = activeId === heading.id;
+            return (
+              <li
+                key={heading.id}
+                className={`toc-item${heading.level === 3 ? ' toc-item-sub' : ''}`}
+              >
+                <a
+                  href={`#${heading.id}`}
+                  className={`toc-link${isActive ? ' is-active' : ''}`}
+                  aria-current={isActive ? 'location' : undefined}
+                  onClick={() => setActiveId(heading.id)}
+                >
+                  <span className="toc-num" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="toc-text">{heading.text}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ol>
+      </nav>
+    </aside>
   );
 }

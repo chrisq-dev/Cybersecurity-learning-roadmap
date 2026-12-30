@@ -8,32 +8,31 @@ export default function Sidebar({ structure }) {
 
   return (
     <aside className="sidebar">
-      <div style={{ marginBottom: '1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <h2 className="serif-title" style={{ fontSize: '1.5rem', margin: 0, border: 'none' }}>
-          <em style={{ color: 'var(--accent-primary)' }}>Ciberseguridad</em>
+      <div className="sidebar-head">
+        <h2 className="sidebar-title">
+          Ciberseguridad
         </h2>
-        <button className="mobile-menu-btn" onClick={() => setIsOpen(!isOpen)}>
+        <button
+          type="button"
+          className="mobile-menu-btn"
+          aria-expanded={isOpen}
+          onClick={() => setIsOpen(!isOpen)}
+        >
           {isOpen ? 'Cerrar' : 'Menu'}
         </button>
       </div>
 
       <nav className={`sidebar-nav ${isOpen ? 'open' : ''}`}>
         {structure.map((section, index) => (
-          <div key={index} style={{ marginBottom: '1.5rem' }}>
-            <h4 style={{
-              fontSize: '0.75rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.06em',
-              color: 'var(--text-dark)',
-              marginBottom: '0.6rem'
-            }}>
+          <div key={index} className="sidebar-section">
+            <h4 className="sidebar-category">
               {section.category}
             </h4>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            <ul className="sidebar-list">
               {section.pages.map((page, pIdx) => {
                 const slugString = page.slug.join('/');
                 return (
-                  <li key={pIdx} style={{ marginBottom: '0.3rem' }}>
+                  <li key={pIdx}>
                     <Link href={`/${slugString}`} className="sidebar-link">
                       {page.title}
                     </Link>

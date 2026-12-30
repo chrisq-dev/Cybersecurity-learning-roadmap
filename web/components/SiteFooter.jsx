@@ -8,7 +8,10 @@ export default function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-inner">
-        <p>© {year} cbsdev.lat · Proyecto educativo abierto</p>
+        <p className="footer-copy">
+          <span className="footer-mark">cbsdev.lat</span>
+          <span>© {year} · Proyecto educativo abierto</span>
+        </p>
         <nav className="footer-links" aria-label="Enlaces del pie de página">
           <Link href="/guias">Guías</Link>
           <Link href="/rutas">Rutas</Link>

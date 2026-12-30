@@ -42,7 +42,10 @@ export default async function GuiasPage({ searchParams }) {
   return (
     <div className="guides-page">
       <header className="guides-header">
-        <p className="section-kicker">Catálogo completo</p>
+        <p className="section-kicker">
+          <span className="kicker-index" aria-hidden="true">{String(pages.length).padStart(3, '0')}</span>
+          Catálogo completo
+        </p>
         <h1 className="serif-title">Todas las guías</h1>
         <p>
           {pages.length} guías organizadas en {AREAS.length} áreas. Busca por tema, filtra por

@@ -3,6 +3,8 @@ import { AREAS } from '../lib/areas';
 import { ROADMAP_STEPS } from '../lib/roadmap';
 import Link from 'next/link';
 import { FaArrowRight, FaSearch } from 'react-icons/fa';
+import Reveal from '../components/Reveal';
+import CountUp from '../components/CountUp';
 
 const TOPICS = ['Linux', 'Phishing', 'OWASP', 'Cloud', 'Blue Team', 'Empleabilidad'];
 
@@ -34,6 +36,15 @@ export default function Home() {
 
     return { ...area, links };
   }).filter((area) => area.links.length > 0);
+
+  const tickerItems = [
+    `${totalPages} guías`,
+    `${AREAS.length} áreas`,
+    '100% en español',
+    '100% abierto',
+    'Sin registro',
+    'En construcción constante',
+  ];
 
   const collectionJsonLd = {
     "@context": "https://schema.org",
@@ -95,7 +106,7 @@ export default function Home() {
 
         <div className="hero-actions">
           <Link href="/inicio-aqui" className="cta-btn-primary">
-            Comenzar desde cero <FaArrowRight size={13} />
+            Comenzar desde cero <FaArrowRight size={13} aria-hidden="true" />
           </Link>
           <Link href="/rutas" className="cta-btn-secondary">
             Ver rutas temáticas
@@ -103,37 +114,61 @@ export default function Home() {
         </div>
 
         <div className="home-stats">
-          <div><strong>{totalPages}</strong> guías</div>
-          <span className="stats-divider">|</span>
-          <div><strong>{AREAS.length}</strong> áreas</div>
-          <span className="stats-divider">|</span>
-          <div>100% en español</div>
+          <div className="stat">
+            <strong><CountUp value={totalPages} /></strong>
+            <span>guías</span>
+          </div>
+          <div className="stat">
+            <strong><CountUp value={AREAS.length} /></strong>
+            <span>áreas</span>
+          </div>
+          <div className="stat">
+            <strong>100%</strong>
+            <span>en español</span>
+          </div>
         </div>
       </section>
 
+      <div className="ticker" aria-hidden="true">
+        <div className="ticker-track">
+          {[0, 1].map((groupIndex) => (
+            <div className="ticker-group" key={groupIndex}>
+              {[...tickerItems, ...tickerItems].map((item, index) => (
+                <span className="ticker-item" key={`${groupIndex}-${index}`}>
+                  {item}
+                  <span className="ticker-dot" />
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+
       <section className="home-roadmap" aria-labelledby="home-roadmap-title">
-        <div className="home-roadmap-heading">
+        <Reveal className="home-roadmap-heading">
           <div>
             <p className="section-kicker">Secuencia sugerida</p>
             <h2 id="home-roadmap-title">Ruta de estudio recomendada</h2>
           </div>
           <Link href="/rutas#ruta-lineal">Ver la ruta completa →</Link>
-        </div>
+        </Reveal>
         <div className="roadmap-strip">
           {ROADMAP_STEPS.slice(0, 4).map((step, index) => (
-            <div key={step.num} className="roadmap-item">
-              <Link href={step.href} className="roadmap-step">
-                <span className="roadmap-step-num">{step.num}</span>
-                <span className="roadmap-step-label">{step.label}</span>
-              </Link>
-              {index < 3 && <span className="roadmap-arrow" aria-hidden="true">→</span>}
-            </div>
+            <Reveal key={step.num} className="roadmap-reveal" delay={index * 70}>
+              <div className="roadmap-item">
+                <Link href={step.href} className="roadmap-step">
+                  <span className="roadmap-step-num">{step.num}</span>
+                  <span className="roadmap-step-label">{step.label}</span>
+                </Link>
+                {index < 3 && <span className="roadmap-arrow" aria-hidden="true">→</span>}
+              </div>
+            </Reveal>
           ))}
         </div>
       </section>
 
       <section className="explore-map" aria-labelledby="explore-map-title">
-        <div className="explore-heading">
+        <Reveal className="explore-heading">
           <div>
             <p className="section-kicker">{AREAS.length} áreas conectadas</p>
             <h2 id="explore-map-title">Explorar el mapa</h2>
@@ -143,32 +178,43 @@ export default function Home() {
             Después puedes profundizar con una <Link href="/rutas">ruta temática</Link> o buscar
             directamente en el <Link href="/guias">catálogo completo</Link>.
           </p>
-        </div>
+        </Reveal>
 
         <div className="area-grid">
-          {exploreAreas.map((area) => (
-            <div key={area.id} className="book-card area-card">
-              <h3>
-                <Link href={area.links[0][1]} className="area-title-link">
-                  {area.title}
-                </Link>
-              </h3>
-              <p className="area-description">{area.description}</p>
-              <div className="area-links">
-                {area.links.map(([label, href]) => (
-                  <Link key={href} href={href}>
-                    {label}
+          {exploreAreas.map((area, index) => (
+            <Reveal key={area.id} className="area-reveal" delay={(index % 3) * 80}>
+              <article className="book-card area-card">
+                <div className="area-card-top">
+                  <span className="area-index" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="area-arrow" aria-hidden="true">↗</span>
+                </div>
+                <h3>
+                  <Link href={area.links[0][1]} className="area-title-link">
+                    {area.title}
                   </Link>
-                ))}
-              </div>
-            </div>
+                </h3>
+                <p className="area-description">{area.description}</p>
+                <div className="area-links">
+                  {area.links.map(([label, href]) => (
+                    <Link key={href} href={href}>
+                      {label}
+                    </Link>
+                  ))}
+                </div>
+              </article>
+            </Reveal>
           ))}
         </div>
       </section>
 
-      <section className="open-source-note">
-        <h2 className="serif-title">Proyecto abierto</h2>
+      <Reveal as="section" className="open-source-note">
         <div>
+          <p className="section-kicker">Open source</p>
+          <h2 className="serif-title">Proyecto abierto</h2>
+        </div>
+        <div className="open-source-copy">
           <p>
             Esta guía está en construcción constante. La idea es seguir agregando recursos,
             mejorando explicaciones y corrigiendo contenido conforme estudio, contrasto fuentes
@@ -183,7 +229,7 @@ export default function Home() {
             .
           </p>
         </div>
-      </section>
+      </Reveal>
     </div>
   );
 }
