@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#ffffff"/>
-  <path
-    fill="#050505"
-    d="M32 6 12 13v16c0 13.6 8.1 24.4 20 29 11.9-4.6 20-15.4 20-29V13L32 6Zm0 8.2 12 4.2v10.8c0 8.8-4.6 16.4-12 20.4-7.4-4-12-11.6-12-20.4V18.4l12-4.2Z"
-  />
-  <path
-    fill="#050505"
-    d="M32 20.5 25 23v7.1c0 5.1 2.6 9.5 7 12 4.4-2.5 7-6.9 7-12V23l-7-2.5Z"
-  />
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <g fill="#ffc700">
+    <circle cx="22.5" cy="13" r="3.5"/>
+    <circle cx="32" cy="13" r="3.5"/>
+    <circle cx="41.5" cy="13" r="3.5"/>
+    <circle cx="51" cy="13" r="3.5"/>
+    <circle cx="13" cy="22.5" r="3.5"/>
+    <circle cx="13" cy="32" r="3.5"/>
+    <circle cx="13" cy="41.5" r="3.5"/>
+    <circle cx="22.5" cy="51" r="3.5"/>
+    <circle cx="32" cy="51" r="3.5"/>
+    <circle cx="41.5" cy="51" r="3.5"/>
+    <circle cx="51" cy="51" r="3.5"/>
+  </g>
 </svg>
