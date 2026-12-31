@@ -7,7 +7,7 @@ import { notFound } from 'next/navigation';
 import { OFFICIAL_SOURCES } from '../../lib/officialSources.mjs';
 
 const BASE_URL = "https://cbsdev.lat";
-const SOCIAL_IMAGE = "/og-mapa-ciberseguridad.png";
+const SOCIAL_IMAGE = "/og-cbsdev-2026.png";
 const LEVEL_LABELS = {
   inicial: "Introductorio",
   intermedio: "Intermedio",

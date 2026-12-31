@@ -33,6 +33,6 @@ export function proxy(request) {
 
 export const config = {
   matcher: [
-    '/((?!api|_next|favicon.ico|icon.svg|robots.txt|sitemap.xml|og-mapa-ciberseguridad.png|opengraph-image).*)',
+    '/((?!api|_next|favicon.ico|icon.svg|robots.txt|sitemap.xml|og-[a-z0-9-]+\\.png|opengraph-image).*)',
   ],
 };

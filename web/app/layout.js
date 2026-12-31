@@ -7,7 +7,7 @@ import SiteFooter from '../components/SiteFooter';
 const BASE_URL = "https://cbsdev.lat";
 const SITE_TITLE = "Mapa abierto de ciberseguridad en español";
 const SITE_DESCRIPTION = "Colección abierta de explicaciones y recursos para consultar fundamentos, conectar conceptos y explorar la ciberseguridad en español.";
-const SOCIAL_IMAGE = "/og-mapa-ciberseguridad.png";
+const SOCIAL_IMAGE = "/og-cbsdev-2026.png";
 
 const doto = Doto({
   subsets: ["latin"],

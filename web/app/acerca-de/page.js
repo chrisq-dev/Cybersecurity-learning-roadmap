@@ -10,7 +10,7 @@ const BASE_URL = 'https://cbsdev.lat';
 const GITHUB_PROFILE = 'https://github.com/chrisq-dev';
 const LINKEDIN_PROFILE = 'https://www.linkedin.com/in/chrisqdev/';
 const REPO_URL = 'https://github.com/chrisq-dev/Cybersecurity-learning-roadmap';
-const SOCIAL_IMAGE = '/og-mapa-ciberseguridad.png';
+const SOCIAL_IMAGE = '/og-cbsdev-2026.png';
 const META_TITLE = 'Acerca de Christian Quiñones';
 const META_DESCRIPTION =
   'Hola, soy Christian Quiñones, desarrollador backend y estudiante de ciberseguridad. Conoce por qué existe cbsdev.lat y cómo está armado este mapa abierto en español.';

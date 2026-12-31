@@ -17,7 +17,7 @@ export const metadata = {
     siteName: 'cbsdev.lat',
     locale: 'es_MX',
     type: 'website',
-    images: [{ url: '/og-mapa-ciberseguridad.png', width: 1200, height: 630, alt: 'Guías de ciberseguridad en español' }],
+    images: [{ url: '/og-cbsdev-2026.png', width: 1200, height: 630, alt: 'Guías de ciberseguridad en español' }],
   },
 };
 
