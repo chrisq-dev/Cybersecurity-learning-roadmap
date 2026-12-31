@@ -16,7 +16,7 @@ Esto no es un mapa cerrado que promete enseñarte todo. La ciberseguridad es inf
 
 **→ [Comenzar desde cero](https://cbsdev.lat/inicio-aqui)**
 
-<img width="1200" height="630" alt="cbsdev.lat — mapa abierto de ciberseguridad en español" src="https://cbsdev.lat/og-mapa-ciberseguridad.png" />
+<img width="1200" height="624" alt="imagen" src="https://github.com/user-attachments/assets/8233a470-fea3-4ac6-a300-d10c744df387" />
 
 ---
 
