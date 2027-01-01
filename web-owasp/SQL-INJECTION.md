@@ -1,9 +1,27 @@
 ---
 title: "Inyección SQL (SQLi): Engañando al Archivero"
+description: "Inyección SQL explicada desde cero: cómo funciona, variantes, ejemplos seguros y defensas con consultas preparadas y mínimo privilegio."
 level: "intermedio"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "OWASP SQL Injection Prevention Cheat Sheet, CWE-89 y PortSwigger Web Security Academy consultados el 2026-12-30"
+official_sources:
+  - title: "OWASP SQL Injection Prevention Cheat Sheet"
+    url: "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+  - title: "OWASP WSTG: Testing for SQL Injection"
+    url: "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05-Testing_for_SQL_Injection"
+  - title: "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"
+    url: "https://cwe.mitre.org/data/definitions/89.html"
+  - title: "PortSwigger Web Security Academy: SQL injection"
+    url: "https://portswigger.net/web-security/sql-injection"
+related:
+  - "web-owasp/OWASP-TOP-10"
+  - "web-owasp/XSS"
+  - "web-owasp/BURP-SUITE"
+  - "database-security/FUNDAMENTOS-DB"
 ---
+
 
 # Inyección SQL (SQLi): Engañando al Archivero
 
@@ -419,3 +437,12 @@ Un Web Application Firewall (WAF) o Sistema de Detección de Intrusiones (IDS) p
 7. Durante un pentest, encuentras que el parámetro `id` en la URL `producto.php?id=5` es vulnerable a SQLi. Sin embargo, cuando intentas `' OR 1=1 --`, el servidor devuelve un error 500. Cuando pruebas `' OR 1=2 --`, también devuelve error 500. Como determinas si realmente hay SQLi o es un falso positivo?
 
 8. Un equipo de seguridad implementa un WAF que bloquea peticiones que contengan " UNION SELECT ". Explica dos técnicas que un atacante podría usar para evadir este filtro.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [OWASP Top 10: El Catálogo Universal de Vulnerabilidades](./OWASP-TOP-10.md)
+- [XSS (Cross-Site Scripting): El Parásito del Navegador](./XSS.md)
+- [Burp Suite desde cero: interceptar y analizar tráfico HTTP](./BURP-SUITE.md)
+- [Fundamentos de Bases de Datos: El Maletín y La Bóveda](../database-security/FUNDAMENTOS-DB.md)

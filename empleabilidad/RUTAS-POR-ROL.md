@@ -1,11 +1,26 @@
 ---
-title: "Rutas de Carrera: Las Clases RPG"
+title: "Rutas de carrera en ciberseguridad: SOC, DFIR, pentesting, cloud y GRC"
+description: "Rutas de carrera en ciberseguridad: funciones, sueldo orientativo, habilidades y progresión en SOC, DFIR, pentesting, cloud, GRC y más."
 level: "inicial"
 content_type: "ruta"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework, ENISA ECSF y CISA Cyber Career Pathways consultados el 2026-12-30"
+official_sources:
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  - title: "ENISA European Cybersecurity Skills Framework (ECSF)"
+    url: "https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf"
+  - title: "CISA/NICCS Cyber Career Pathways Tool"
+    url: "https://niccs.cisa.gov/workforce-development/cyber-career-pathways-tool"
+related:
+  - "empleabilidad/MAPA-DE-SKILLS"
+  - "empleabilidad/EMPLEO-READY"
+  - "empleabilidad/RUTA-TRABAJO"
 ---
 
-# Rutas de Carrera: Las Clases RPG
+
+# Rutas de carrera en ciberseguridad: SOC, DFIR, pentesting, cloud y GRC
 
 ## Objetivo de esta Guía
 
@@ -252,3 +267,11 @@ Revisa si sabes elegir tu clase:
 5. Un candidato tiene experiencia en Linux, scripting en Bash y Python, y disfruta la investigación ofensiva, pero no tiene interés en cumplimiento normativo ni en documentación extensa. Entre Pentester, SOC Analyst, y Analista GRC, ¿cuál es la ruta más natural y por qué? ¿Qué certificación debería priorizar?
 
 6. Una empresa mediana busca contratar un profesional de seguridad que pueda manejar desde la configuración del firewall hasta la redacción de políticas para una auditoría ISO 27001. La empresa no tiene presupuesto para un equipo grande. Explica qué combinación de roles (y en qué orden de prioridad) debería buscar, y qué perfil ("clase") cubriría la mayor parte de las necesidades.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Habilidades y certificaciones por rol en ciberseguridad](./MAPA-DE-SKILLS.md)
+- [¿Cuándo estoy listo para trabajar en ciberseguridad?](./EMPLEO-READY.md)
+- [Cómo buscar trabajo en ciberseguridad: estrategia y portales](./RUTA-TRABAJO.md)

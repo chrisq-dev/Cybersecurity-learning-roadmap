@@ -1,20 +1,24 @@
 ---
 title: "OWASP Top 10: El Catálogo Universal de Vulnerabilidades"
+description: "Guía del OWASP Top 10: categorías, ejemplos, relación con cumplimiento y cómo priorizar riesgos en aplicaciones web reales."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
-reviewed: "2026-06-28"
-reviewed_against: "OWASP Top 10:2025 y PCI DSS v4.0.1"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "OWASP Top 10, OWASP ASVS y CWE Top 25 consultados el 2026-12-30"
 official_sources:
-  - title: "OWASP Top 10:2025"
-    url: "https://owasp.org/Top10/2025/"
-  - title: "PCI SSC — Biblioteca de documentos PCI DSS v4.0.1"
-    url: "https://www.pcisecuritystandards.org/document_library/"
-  - title: "ICO Annual Report 2020-21 — British Airways y Marriott"
-    url: "https://ico.org.uk/media2/migrated/2620166/hc-354-information-commissioners-ara-2020-21.pdf"
-  - title: "MDN Web Security"
-    url: "https://developer.mozilla.org/en-US/docs/Web/Security"
+  - title: "OWASP Top 10"
+    url: "https://owasp.org/www-project-top-ten/"
+  - title: "OWASP Application Security Verification Standard (ASVS)"
+    url: "https://owasp.org/www-project-application-security-verification-standard/"
+  - title: "CWE Top 25 Most Dangerous Software Weaknesses"
+    url: "https://cwe.mitre.org/top25/"
+related:
+  - "web-owasp/SQL-INJECTION"
+  - "web-owasp/XSS"
+  - "web-owasp/HTTP"
 ---
+
 
 # OWASP Top 10: El Catálogo Universal de Vulnerabilidades
 
@@ -191,3 +195,11 @@ OWASP también pública un "OWASP API Security Top 10" que es diferente del Top 
 7. Un cliente te pide que priorices las vulnerabilidades de su aplicación. Tiene SQL Injection (A05), IDOR (A01) y falta de HSTS (A02). Todas son reales. ¿Cuál arreglarías primero y por qué?
 
 8. Explica por qué el OWASP Top 10 no es suficiente como único estándar de seguridad para una aplicación que maneja datos financieros. Que otros estándares o guías complementarias debería usar la empresa?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Inyección SQL (SQLi): Engañando al Archivero](./SQL-INJECTION.md)
+- [XSS (Cross-Site Scripting): El Parásito del Navegador](./XSS.md)
+- [El Protocolo HTTP: El Mensajero del Restaurante](./HTTP.md)

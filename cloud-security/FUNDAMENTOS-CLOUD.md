@@ -1,9 +1,26 @@
 ---
 title: "Fundamentos de la Nube: La Computadora de Alguien Más"
+description: "Fundamentos de seguridad en la nube: modelos de servicio, responsabilidad compartida, identidad, redes, registro y riesgos habituales."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST SP 800-145, CISA Cloud Security y AWS/Azure shared responsibility consultados el 2026-12-30"
+official_sources:
+  - title: "NIST SP 800-145: The NIST Definition of Cloud Computing"
+    url: "https://csrc.nist.gov/pubs/sp/800/145/final"
+  - title: "CISA: Cloud Security"
+    url: "https://www.cisa.gov/topics/cloud-security"
+  - title: "AWS Shared Responsibility Model"
+    url: "https://aws.amazon.com/compliance/shared-responsibility-model/"
+  - title: "Microsoft Learn: Shared responsibility in the cloud"
+    url: "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility"
+related:
+  - "cloud-security/IAM-STORAGE-LOGGING"
+  - "cloud-security/IAM-AVANZADO"
+  - "cloud-security/AWS-AZURE-GCP"
 ---
+
 
 # Fundamentos de la Nube: La Computadora de Alguien Más
 
@@ -399,3 +416,11 @@ Responde estas preguntas para verificar si comprendes los conceptos:
 7. Por qué el endpoint de metadatos de AWS (169.254.169.254) es un objetivo crítico para un atacante que explota una vulnerabilidad SSRF en una aplicación web alojada en EC2?
 
 8. Una empresa tiene todos sus backups en la misma cuenta de AWS que los servidores de producción. Que riesgo específico corre si un atacante compromete la cuenta?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [IAM, Storage y Logs: Las Piezas Clave de la Nube](./IAM-STORAGE-LOGGING.md)
+- [IAM Avanzado: Escalada de Privilegios y Máscaras](./IAM-AVANZADO.md)
+- [AWS, Azure y GCP: Los Tres Reyes de la Nube](./AWS-AZURE-GCP.md)

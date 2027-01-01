@@ -1,18 +1,24 @@
 ---
 title: "OWASP Top 10 para LLMs: Hackeando el Lenguaje"
+description: "OWASP Top 10 para aplicaciones LLM: riesgos de prompt injection, fuga de datos, agencia excesiva y controles recomendados."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
-reviewed: "2026-06-28"
-reviewed_against: "OWASP Top 10 for LLM Applications 2025 y OWASP GenAI Security Project 2026"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "OWASP Top 10 for LLM Applications 2025, NIST AI 600-1 y MITRE ATLAS consultados el 2026-12-30"
 official_sources:
-  - title: "OWASP — Top 10 for LLM Applications 2025"
+  - title: "OWASP Top 10 for LLM Applications"
     url: "https://genai.owasp.org/llm-top-10/"
-  - title: "OWASP — Top 10 for Agentic Applications"
-    url: "https://genai.owasp.org/2025/12/09/owasp-genai-security-project-releases-top-10-risks-and-mitigations-for-agentic-ai-security/"
-  - title: "NIST — AI Risk Management Framework"
-    url: "https://www.nist.gov/itl/ai-risk-management-framework"
+  - title: "NIST AI 600-1: Generative AI Profile"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  - title: "MITRE ATLAS"
+    url: "https://atlas.mitre.org/"
+related:
+  - "ai-security/FUNDAMENTOS-IA"
+  - "ai-security/PROMPT-INJECTION-PRACTICO"
+  - "ai-security/IA-EN-DEFENSA"
 ---
+
 # OWASP Top 10 para LLMs: Hackeando el Lenguaje
 
 ## Objetivo de esta Guía
@@ -111,3 +117,11 @@ Todo esto sin escribir una sola línea de código malicioso. Solo hablando.
 6. Durante una auditoría de seguridad, descubres que el equipo de desarrollo descargó un modelo open-source de internet sin verificar su origen. ¿Qué riesgos específicos introduces al no auditar la cadena de suministro del modelo?
 
 ---
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Fundamentos de IA y LLMs: La Nueva Frontera](./FUNDAMENTOS-IA.md)
+- [Prompt injection en la práctica: ejemplos, riesgos y defensas](./PROMPT-INJECTION-PRACTICO.md)
+- [IA en Defensa: El Copiloto del Blue Team](./IA-EN-DEFENSA.md)

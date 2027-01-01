@@ -1,9 +1,24 @@
 ---
 title: "Fundamentos de Linux: El Idioma de los Servidores"
+description: "Fundamentos de Linux para ciberseguridad: sistema de archivos, usuarios, permisos, procesos, terminal y por qué domina los servidores."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "Linux Foundation, documentación del kernel de Linux y Ubuntu Server consultados el 2026-12-30"
+official_sources:
+  - title: "Linux Foundation: Introduction to Linux"
+    url: "https://training.linuxfoundation.org/training/introduction-to-linux/"
+  - title: "The Linux Kernel documentation"
+    url: "https://docs.kernel.org/"
+  - title: "Ubuntu Server documentation"
+    url: "https://documentation.ubuntu.com/server/"
+related:
+  - "linux/COMANDOS-BASICOS"
+  - "linux/PERMISOS-USUARIOS"
+  - "linux/HARDENING-BASICO"
 ---
+
 
 # Fundamentos de Linux: El Idioma de los Servidores
 
@@ -404,3 +419,11 @@ Un atacante que compromete un servidor Linux suele seguir estos pasos:
 7. Examinas `/etc/passwd` y ves que hay una cuenta llamada `backup` con shell `/bin/bash` que ha estado inactiva por 3 años. La contraseña de la cuenta tiene 20 caracteres. Explica por qué esta cuenta sigue siendo un riesgo de seguridad, incluso con una contraseña fuerte.
 
 8. Un atacante logra acceso a tu servidor como el usuario `www-data` (el usuario del servidor web). Explica por qué este es solo el primer paso y describe que debe hacer el atacante para volverse root. Menciona al menos dos técnicas específicas de escalada de privilegios que usaría.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Comandos Básicos: Navegación Táctica y Búsqueda](./COMANDOS-BASICOS.md)
+- [Permisos y Usuarios: El Castillo y Sus Reglas](./PERMISOS-USUARIOS.md)
+- [Hardening Básico: Blindando el Castillo](./HARDENING-BASICO.md)

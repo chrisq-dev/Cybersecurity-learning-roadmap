@@ -1,9 +1,24 @@
 ---
 title: "Fundamentos de IA y LLMs: La Nueva Frontera"
+description: "Fundamentos de IA y LLMs para seguridad: cómo funcionan, por qué fallan, prompt injection, agencia, riesgos y defensas por capas."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST AI RMF 1.0, OWASP Top 10 para LLM y CISA AI consultados el 2026-12-30"
+official_sources:
+  - title: "NIST AI Risk Management Framework"
+    url: "https://www.nist.gov/itl/ai-risk-management-framework"
+  - title: "OWASP Top 10 for LLM Applications"
+    url: "https://genai.owasp.org/llm-top-10/"
+  - title: "CISA: Artificial Intelligence"
+    url: "https://www.cisa.gov/ai"
+related:
+  - "ai-security/OWASP-TOP-10-LLM"
+  - "ai-security/PROMPT-INJECTION-PRACTICO"
+  - "ai-security/IA-EN-DEFENSA"
 ---
+
 # Fundamentos de IA y LLMs: La Nueva Frontera
 
 ## Objetivo de esta Guía
@@ -221,3 +236,11 @@ Una vez que tengo acceso a los datos, buscaría una forma de sacarlos. Podría p
 6. Tu jefe te dice: "El LLM pasó todas las pruebas de seguridad internas, así que podemos darle acceso total a la base de datos de clientes". ¿Por qué esto sigue siendo una mala idea?
 
 ---
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [OWASP Top 10 para LLMs: Hackeando el Lenguaje](./OWASP-TOP-10-LLM.md)
+- [Prompt injection en la práctica: ejemplos, riesgos y defensas](./PROMPT-INJECTION-PRACTICO.md)
+- [IA en Defensa: El Copiloto del Blue Team](./IA-EN-DEFENSA.md)

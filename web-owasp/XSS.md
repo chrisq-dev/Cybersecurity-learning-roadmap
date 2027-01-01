@@ -1,9 +1,26 @@
 ---
 title: "XSS (Cross-Site Scripting): El Parásito del Navegador"
+description: "Cross-Site Scripting (XSS): tipos reflejado, almacenado y DOM, ejemplos, impacto y controles de codificación, CSP y sanitización."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "OWASP XSS Prevention Cheat Sheet, CWE-79 y PortSwigger Web Security Academy consultados el 2026-12-30"
+official_sources:
+  - title: "OWASP Cross Site Scripting Prevention Cheat Sheet"
+    url: "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+  - title: "OWASP: Cross Site Scripting (XSS)"
+    url: "https://owasp.org/www-community/attacks/xss/"
+  - title: "CWE-79: Improper Neutralization of Input During Web Page Generation"
+    url: "https://cwe.mitre.org/data/definitions/79.html"
+  - title: "PortSwigger Web Security Academy: Cross-site scripting"
+    url: "https://portswigger.net/web-security/cross-site-scripting"
+related:
+  - "web-owasp/SQL-INJECTION"
+  - "web-owasp/OWASP-TOP-10"
+  - "web-owasp/BURP-SUITE"
 ---
+
 
 # XSS (Cross-Site Scripting): El Parásito del Navegador
 
@@ -250,3 +267,11 @@ La bandera `HttpOnly` en las cookies evita que el JavaScript del navegador acced
 7. Un atacante descubre un XSS almacenado en el campo "descripción del producto" de una tienda en línea. Describe tres acciones maliciosas que podría realizar el script además de robar cookies.
 
 8. Durante una auditoría, encuentras que el sitio tiene un CSP que incluye `'unsafe-inline'` en `script-src`. Por qué esto debilita significativamente la protección contra XSS?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Inyección SQL (SQLi): Engañando al Archivero](./SQL-INJECTION.md)
+- [OWASP Top 10: El Catálogo Universal de Vulnerabilidades](./OWASP-TOP-10.md)
+- [Burp Suite desde cero: interceptar y analizar tráfico HTTP](./BURP-SUITE.md)

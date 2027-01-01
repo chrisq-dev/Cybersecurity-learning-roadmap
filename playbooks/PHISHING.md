@@ -1,9 +1,27 @@
 ---
 title: "Playbook: Compromiso por Phishing"
+description: "Playbook de phishing: cómo actuar ante un clic accidental, correo sospechoso o compromiso de cuenta, con contención, erradicación y cierre."
 level: "intermedio"
 content_type: "playbook"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST SP 800-61 Rev. 3, CISA y FTC consultados el 2026-12-30"
+official_sources:
+  - title: "CISA: Avoiding Social Engineering and Phishing Attacks"
+    url: "https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks"
+  - title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations"
+    url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  - title: "MITRE ATT&CK: Phishing (T1566)"
+    url: "https://attack.mitre.org/techniques/T1566/"
+  - title: "FTC Consumer Advice: How to recognize and avoid phishing scams"
+    url: "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+related:
+  - "email-security/ANALISIS-PHISHING"
+  - "social-engineering/FUNDAMENTOS-PHISHING"
+  - "playbooks/CUENTA-COMPROMETIDA"
+  - "blue-team/RESPUESTA-INCIDENTES"
 ---
+
 # Playbook: Compromiso por Phishing
 
 Alguien ya hizo clic donde no debía. El atacante está adentro del buzón leyendo correos que no debería. Es momento de actuar siguiendo el protocolo establecido.
@@ -321,3 +339,12 @@ Revisa si puedes asegurar las comunicaciones:
 3. Si el atacante utilizó la cuenta comprometida de Finanzas para enviarle un correo malicioso al CEO de la empresa, ¿A qué fase de la cadena de ataque militar (Cyber Kill Chain) corresponde esta acción y cómo se relaciona con el "Movimiento Lateral"?
 4. Después de resolver el incidente, el **Purple Team** se reúne. Como resultado de esta crisis, recomiendan instalar un **Secure Email Gateway (SEG)** para escanear y reescribir las URLs antes de que lleguen a los buzones. ¿A qué fase del Ciclo de Vida de Respuesta a Incidentes (PICERL) corresponde implementar nuevas defensas para evitar que el mismo error vuelva a suceder en el futuro? (Lecturas Aprendidas).
 5. Explica qué son SPF, DKIM y DMARC y cómo estos registros DNS ayudan a prevenir la suplantación de dominio en ataques de phishing.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Cómo analizar un correo de phishing: cabeceras, enlaces y adjuntos](../email-security/ANALISIS-PHISHING.md)
+- [Fundamentos de Phishing: El Espejismo Digital](../social-engineering/FUNDAMENTOS-PHISHING.md)
+- [Playbook: Cuenta Comprometida (Insider Threat)](./CUENTA-COMPROMETIDA.md)
+- [Respuesta a incidentes: fases PICERL y cómo actuar paso a paso](../blue-team/RESPUESTA-INCIDENTES.md)

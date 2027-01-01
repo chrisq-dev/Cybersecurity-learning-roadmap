@@ -1,9 +1,24 @@
 ---
 title: "Roadmap Inicial de 90 Días"
+description: "Plan de estudio de 90 días para ciberseguridad: fundamentos, redes, Linux, web, blue team y portafolio con enlaces a guías y práctica."
 level: "referencia"
 content_type: "ruta"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework, CISA career development y guías internas revisadas el 2026-12-30"
+official_sources:
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  - title: "CISA Cybersecurity Education and Career Development"
+    url: "https://www.cisa.gov/cybersecurity-education-career-development"
+  - title: "TryHackMe"
+    url: "https://tryhackme.com/"
+related:
+  - "laboratorios/HOME-LAB"
+  - "recursos/PLATAFORMAS-DE-PRACTICA"
+  - "empleabilidad/PROYECTOS-PORTAFOLIO"
 ---
+
 
 # Roadmap Inicial de 90 Días
 
@@ -209,3 +224,11 @@ Pero deberías tener una base más clara para elegir:
 - Buscar prácticas o empleo junior.
 
 La meta no es terminar. Es saber continuar.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Cómo montar un laboratorio casero de ciberseguridad sin gastar](../laboratorios/HOME-LAB.md)
+- [Plataformas de Práctica](./PLATAFORMAS-DE-PRACTICA.md)
+- [Portafolio de ciberseguridad: proyectos y laboratorio casero que sí cuentan](../empleabilidad/PROYECTOS-PORTAFOLIO.md)

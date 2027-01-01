@@ -1,11 +1,28 @@
 ---
-title: "SIEM y MITRE ATT&CK: El Cerebro y El Diccionario"
+title: "SIEM y MITRE ATT&CK: cómo detectar ataques en la práctica"
+description: "SIEM y MITRE ATT&CK: cómo centralizar logs, crear reglas de detección, priorizar alertas y mapear técnicas adversarias reales."
 level: "intermedio"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "MITRE ATT&CK, MITRE D3FEND, NIST SP 800-92 y Wazuh docs consultados el 2026-12-30"
+official_sources:
+  - title: "MITRE ATT&CK"
+    url: "https://attack.mitre.org/"
+  - title: "MITRE D3FEND"
+    url: "https://d3fend.mitre.org/"
+  - title: "NIST SP 800-92: Guide to Computer Security Log Management"
+    url: "https://csrc.nist.gov/pubs/sp/800/92/final"
+  - title: "Wazuh Documentation"
+    url: "https://documentation.wazuh.com/current/index.html"
+related:
+  - "blue-team/LOGS-Y-ALERTAS"
+  - "blue-team/TRIAGE-DE-ALERTAS"
+  - "blue-team/DETECTION-ENGINEERING"
 ---
 
-# SIEM y MITRE ATT&CK: El Cerebro y El Diccionario
+
+# SIEM y MITRE ATT&CK: cómo detectar ataques en la práctica
 
 ## Objetivo de esta Guía
 
@@ -309,3 +326,11 @@ En Splunk (y arquitecturas similares), los Indexers almacenan y procesan datos, 
 13. Configuras una regla de correlación que detecta 5 intentos de inicio de sesión fallidos en 1 minuto desde la misma IP. La regla genera 10,000 alertas en una hora. Que esta mal y como lo corriges?
 14. El SIEM recibe logs de 100 firewalls, 500 servidores, y 10,000 endpoints. El almacenamiento se llena en 3 días en vez de los 30 días planificados. Que estrategias usas para priorizar que logs conservar?
 15. Un administrador de SIEM configura un dashboard de cumplimiento PCI-DSS. Que eventos debe monitorear el dashboard? Como los controles están funcionando correctamente?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Logs vs Alertas: Separando la Basura del Fuego](./LOGS-Y-ALERTAS.md)
+- [Triage de alertas: cómo investigar una alerta paso a paso](./TRIAGE-DE-ALERTAS.md)
+- [Detection Engineering: El Ingeniero de Trampas](./DETECTION-ENGINEERING.md)

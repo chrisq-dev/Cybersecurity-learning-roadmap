@@ -1,9 +1,24 @@
 ---
 title: "Fundamentos de Windows Corporativo: La Isla vs El Imperio"
+description: "Windows corporativo y Active Directory: dominio, bosque, controladores de dominio, autenticación y por qué es un objetivo habitual de atacantes."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "Microsoft Learn (AD DS, PowerShell y security baselines) consultado el 2026-12-30"
+official_sources:
+  - title: "Microsoft Learn: Active Directory Domain Services overview"
+    url: "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+  - title: "Microsoft Learn: PowerShell documentation"
+    url: "https://learn.microsoft.com/en-us/powershell/"
+  - title: "Microsoft Learn: Windows security baselines"
+    url: "https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines"
+related:
+  - "windows-ad/ACTIVE-DIRECTORY"
+  - "windows-ad/WINDOWS-BASICO"
+  - "windows-ad/POWERSHELL-EVENTOS"
 ---
+
 
 # Fundamentos de Windows Corporativo: La Isla vs El Imperio
 
@@ -399,3 +414,11 @@ Revisa si tu mente ya hizo la transición de usuario doméstico a analista corpo
 11. Explica la relación entre mitm6 y NTLM Relay. ¿Por qué la combinación de estos dos ataques es tan efectiva incluso contra redes que tienen buena seguridad perimetral?
 
 12. Un atacante encuentra AD CS instalado en el entorno y descubre que la plantilla de certificado "Corporate Authentication" permite especificar el subject name en la solicitud. ¿Qué ataque puede ejecutar y cuál sería el impacto?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Active Directory: El Trono de Hierro](./ACTIVE-DIRECTORY.md)
+- [Windows Básico: Las Catacumbas del Sistema](./WINDOWS-BASICO.md)
+- [PowerShell y Eventos: Las Cámaras y el Misil](./POWERSHELL-EVENTOS.md)

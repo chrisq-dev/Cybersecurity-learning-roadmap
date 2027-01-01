@@ -1,10 +1,11 @@
 ---
-title: "Parseo de Logs y APIs: El Analista de Datos"
+title: "Analizar logs, JSON, CSV y APIs con Python para ciberseguridad"
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
 ---
-# Parseo de Logs y APIs: El Analista de Datos
+
+# Analizar logs, JSON, CSV y APIs con Python para ciberseguridad
 
 ## Objetivo de esta Guía
 

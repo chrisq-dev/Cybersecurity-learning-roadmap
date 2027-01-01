@@ -1,9 +1,24 @@
 ---
 title: "Fundamentos de Redes: Lo que nadie te explica sobre como viajan los datos"
+description: "Fundamentos de redes: cómo viajan los datos, capas, dispositivos, IP, DNS y por qué entender la red es la base de la ciberseguridad."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "Cisco Networking Academy, IETF RFC 1122 y Cloudflare Learning Center consultados el 2026-12-30"
+official_sources:
+  - title: "Cisco Networking Academy"
+    url: "https://www.netacad.com/"
+  - title: "IETF RFC 1122: Requirements for Internet Hosts"
+    url: "https://www.rfc-editor.org/rfc/rfc1122"
+  - title: "Cloudflare Learning Center: What is a computer network?"
+    url: "https://www.cloudflare.com/learning/network-layer/what-is-a-computer-network/"
+related:
+  - "redes-cisco/MODELO-OSI-TCPIP"
+  - "redes-cisco/IP-SUBNETTING"
+  - "network-security/NMAP"
 ---
+
 
 # Fundamentos de Redes: Lo que nadie te explica sobre como viajan los datos
 
@@ -413,3 +428,11 @@ Un cable que no pasa la certificación puede funcionar a 100 Mbps pero fallar a 
 9. Configuras un cable directo entre dos PCs para transferir archivos. Las PCs no se ven entre si. El cable esta correctamente crimpado. Que podría estar mal y por qué?
 
 10. Que es ARP spoofing y como permite a un atacante interceptar tráfico entre dos dispositivos en la misma red?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Modelo OSI y TCP/IP: El mapa mental que separa a los operadores de los ingenieros](./MODELO-OSI-TCPIP.md)
+- [IP y Subnetting: Como los routers encuentran el camino y como los atacantes lo aprovechan](./IP-SUBNETTING.md)
+- [Nmap desde cero: escaneo de redes para aprender y defenderte](../network-security/NMAP.md)

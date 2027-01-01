@@ -1,11 +1,12 @@
 ---
-title: "La Búsqueda de Empleo: El Maratón Corporativo"
+title: "Cómo buscar trabajo en ciberseguridad: estrategia y portales"
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
 ---
 
-# La Búsqueda de Empleo: El Maratón Corporativo
+
+# Cómo buscar trabajo en ciberseguridad: estrategia y portales
 
 ## Objetivo de esta Guía
 

@@ -1,20 +1,26 @@
 ---
-title: "Respuesta a Incidentes (IR): Los Bomberos"
+title: "Respuesta a incidentes: fases PICERL y cómo actuar paso a paso"
+description: "Respuesta a incidentes paso a paso: fases PICERL, preparación, contención, erradicación, recuperación y lecciones aprendidas con enfoque práctico."
 level: "intermedio"
 content_type: "guia"
-updated: "2026-06-29"
-reviewed: "2026-06-28"
-reviewed_against: "NIST SP 800-61 Rev. 3 y SANS PICERL"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST SP 800-61 Rev. 3, CISA Incident Response Playbooks y SANS PICERL consultados el 2026-12-30"
 official_sources:
-  - title: "NIST SP 800-61 Rev. 3"
+  - title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations"
     url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
-  - title: "SANS — Incident Response"
-    url: "https://www.sans.org/security-resources/glossary-of-terms/incident-response"
-  - title: "CISA — Incident and Vulnerability Response Playbooks"
+  - title: "CISA: Federal Government Cybersecurity Incident and Vulnerability Response Playbooks"
     url: "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf"
+  - title: "CISA: StopRansomware Guide"
+    url: "https://www.cisa.gov/stopransomware"
+related:
+  - "playbooks/PHISHING"
+  - "playbooks/CUENTA-COMPROMETIDA"
+  - "blue-team/FUNDAMENTOS-BLUE-TEAM"
 ---
 
-# Respuesta a Incidentes (IR): Los Bomberos
+
+# Respuesta a incidentes: fases PICERL y cómo actuar paso a paso
 
 ## Objetivo de esta Guía
 
@@ -317,3 +323,11 @@ Reglas para comunicar durante un incidente:
 12. El abogado del cliente te dice que no adquieras evidencia porque "podría ser usada en nuestra contra en una demanda." Cual es tu respuesta ética y profesional?
 13. Un empleado reporta un correo de phishing. Al investigar, descubres que el empleado hizo clic en el enlace, descargó un archivo, y lo ejecutó. El EDR no detecto nada. Que haces?
 14. El equipo de IR trabaja 48 horas seguidas conteniendo un incidente. La calidad de las decisiones empieza a deteriorarse. Como manejas la fatiga del equipo sin comprometer la respuesta?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Playbook: Compromiso por Phishing](../playbooks/PHISHING.md)
+- [Playbook: Cuenta Comprometida (Insider Threat)](../playbooks/CUENTA-COMPROMETIDA.md)
+- [Blue Team y SOC: qué es, roles y cómo funciona un centro de operaciones](./FUNDAMENTOS-BLUE-TEAM.md)

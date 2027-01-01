@@ -1,11 +1,26 @@
 ---
-title: "Proyectos y Portafolio: El Arquitecto vs El Albañil"
+title: "Portafolio de ciberseguridad: proyectos y laboratorio casero que sí cuentan"
+description: "Portafolio de ciberseguridad: proyectos, laboratorio casero, evidencia en GitHub y cómo documentar prácticas que sí convencen en entrevistas."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework, OWASP Juice Shop y Wazuh docs consultados el 2026-12-30"
+official_sources:
+  - title: "OWASP Juice Shop"
+    url: "https://owasp.org/www-project-juice-shop/"
+  - title: "Wazuh Documentation"
+    url: "https://documentation.wazuh.com/current/index.html"
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+related:
+  - "laboratorios/HOME-LAB"
+  - "laboratorios/LAB-SOC-WAZUH"
+  - "empleabilidad/CV-LINKEDIN"
 ---
 
-# Proyectos y Portafolio: El Arquitecto vs El Albañil
+
+# Portafolio de ciberseguridad: proyectos y laboratorio casero que sí cuentan
 
 ## Objetivo de esta Guía
 
@@ -204,3 +219,11 @@ Revisa si tu portafolio está listo para el mundo real:
 5. Diseña la estructura completa de un repositorio de GitHub para un proyecto de "Detección de Ransomware con Wazuh + TheHive + Shuffle" (SIEM + Case Management + SOAR). Incluye: directorios, archivos esperados, contenido del README principal, y qué capturas de pantalla incluirías. Explica cómo cada elemento del repositorio aporta evidencia de una habilidad específica demandada en el mercado laboral.
 
 6. Un candidato tiene 20 proyectos en su GitHub, pero todos son walkthroughs de TryHackMe copiados textualmente de writeups existentes, sin ningún proyecto original ni documentación de errores. Compara este perfil contra otro con 3 proyectos originales bien documentados (un SIEM casero, un despliegue en AWS con Terraform, y un análisis de malware básico). ¿Cuál perfil demuestra más "potencial analítico" y por qué? Justifica tu respuesta usando criterios que un CISO evaluaría en una entrevista.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Cómo montar un laboratorio casero de ciberseguridad sin gastar](../laboratorios/HOME-LAB.md)
+- [Laboratorio SOC casero con Wazuh: logs, detecciones y alertas](../laboratorios/LAB-SOC-WAZUH.md)
+- [CV y LinkedIn para ciberseguridad: plantilla, palabras clave y errores comunes](./CV-LINKEDIN.md)

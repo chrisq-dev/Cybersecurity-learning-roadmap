@@ -1,11 +1,29 @@
 ---
-title: "Fundamentos del Blue Team: El Centro de Mando"
+title: "Blue Team y SOC: qué es, roles y cómo funciona un centro de operaciones"
+description: "Blue Team y SOC explicados: qué hace un centro de operaciones de seguridad, roles, niveles de analista, telemetría y cómo empezar en defensa."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST SP 800-61 Rev. 3, NIST CSF 2.0 y MITRE ATT&CK consultados el 2026-12-30"
+official_sources:
+  - title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations"
+    url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  - title: "NIST Cybersecurity Framework 2.0"
+    url: "https://www.nist.gov/cyberframework"
+  - title: "MITRE ATT&CK"
+    url: "https://attack.mitre.org/"
+  - title: "CISA: Federal Government Cybersecurity Incident and Vulnerability Response Playbooks"
+    url: "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf"
+related:
+  - "blue-team/DIA-A-DIA-SOC-N1"
+  - "blue-team/SIEM-MITRE"
+  - "blue-team/RESPUESTA-INCIDENTES"
+  - "playbooks/PHISHING"
 ---
 
-# Fundamentos del Blue Team: El Centro de Mando
+
+# Blue Team y SOC: qué es, roles y cómo funciona un centro de operaciones
 
 ## Objetivo de esta Guía
 
@@ -427,3 +445,12 @@ Donde la automatización ayuda más:
 16. La empresa tiene 10,000 empleados y 50,000 endpoints. Que tamaños debe tener el equipo de Blue Team? Como justificas la cantidad de personal necesaria ante RRHH?
 17. Que métricas usarías para demostrar el valor del Blue Team a la dirección de la empresa? Como traduces "ataques prevenidos" a lenguaje de negocio?
 18. La automatización esta reemplazando muchos roles en seguridad. Que habilidades debe desarrollar un Blue Teamer para seguir siendo relevante en los próximos 5 años?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Día a día de un analista SOC N1: tareas, herramientas y turnos](./DIA-A-DIA-SOC-N1.md)
+- [SIEM y MITRE ATT&CK: cómo detectar ataques en la práctica](./SIEM-MITRE.md)
+- [Respuesta a incidentes: fases PICERL y cómo actuar paso a paso](./RESPUESTA-INCIDENTES.md)
+- [Playbook: Compromiso por Phishing](../playbooks/PHISHING.md)

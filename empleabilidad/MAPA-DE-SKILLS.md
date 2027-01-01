@@ -1,11 +1,12 @@
 ---
-title: "El Mapa de Skills: El Árbol de Habilidades"
+title: "Habilidades y certificaciones por rol en ciberseguridad"
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
 ---
 
-# El Mapa de Skills: El Árbol de Habilidades
+
+# Habilidades y certificaciones por rol en ciberseguridad
 
 ## Objetivo de esta Guía
 

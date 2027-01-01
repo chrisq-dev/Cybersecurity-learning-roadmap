@@ -1,10 +1,11 @@
 ---
-title: "Python para Seguridad: La Navaja Suiza"
+title: "Python para ciberseguridad: os y requests con ejemplos prácticos"
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
 ---
-# Python para Seguridad: La Navaja Suiza
+
+# Python para ciberseguridad: os y requests con ejemplos prácticos
 
 ## Objetivo de esta Guía
 

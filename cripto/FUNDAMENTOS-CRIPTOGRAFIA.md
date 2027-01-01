@@ -1,11 +1,26 @@
 ---
-title: "Fundamentos de Criptografía"
+title: "Criptografía para ciberseguridad: conceptos básicos explicados"
+description: "Criptografía para ciberseguridad: cifrado simétrico y asimétrico, hashing, firmas, TLS y cómo elegir la herramienta correcta."
 level: "intermedio"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST CSRC Cryptographic Toolkit, NIST SP 800-57 Parte 1 Rev. 5 y OWASP consultados el 2026-12-30"
+official_sources:
+  - title: "NIST Computer Security Resource Center: Cryptographic Standards and Guidelines"
+    url: "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines"
+  - title: "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management"
+    url: "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final"
+  - title: "OWASP Cryptographic Storage Cheat Sheet"
+    url: "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
+related:
+  - "cripto/HASHING-Y-PASSWORDS"
+  - "cripto/PKI-Y-TLS"
+  - "fundamentos/BASE-DE-SEGURIDAD"
 ---
 
-# Fundamentos de Criptografía
+
+# Criptografía para ciberseguridad: conceptos básicos explicados
 
 ## Objetivo de esta Guía
 
@@ -415,3 +430,11 @@ Por eso hay un esfuerzo masivo del NIST, iniciado en 2016, para estandarizar **c
 8. Una empresa implementa su propio sistema de cifrado combinando AES-256-CBC con SHA-256 para la integridad de los mensajes. Identifica al menos dos problemas de seguridad potenciales en esta implementación que un atacante podría explotar. Como se solucionan estos problemas en protocolos modernos?
 
 ---
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Hashing y Contraseñas](./HASHING-Y-PASSWORDS.md)
+- [PKI y TLS](./PKI-Y-TLS.md)
+- [Base de Seguridad: El Arte de Gestionar Riesgos](../fundamentos/BASE-DE-SEGURIDAD.md)

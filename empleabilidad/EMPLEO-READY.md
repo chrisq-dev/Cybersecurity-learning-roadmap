@@ -1,11 +1,27 @@
 ---
-title: "El Semáforo de Lanzamiento: ¿Cuándo estoy listo?"
+title: "¿Cuándo estoy listo para trabajar en ciberseguridad?"
+description: "¿Cuándo estoy listo para trabajar en ciberseguridad? Señales reales, mitos sobre requisitos junior y cómo medir tu preparación sin esperar al momento perfecto."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework, ENISA ECSF y CISA career development consultados el 2026-12-30"
+official_sources:
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  - title: "ENISA European Cybersecurity Skills Framework (ECSF)"
+    url: "https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf"
+  - title: "CISA Cybersecurity Education and Career Development"
+    url: "https://www.cisa.gov/cybersecurity-education-career-development"
+related:
+  - "empleabilidad/CV-LINKEDIN"
+  - "empleabilidad/PROYECTOS-PORTAFOLIO"
+  - "empleabilidad/ENTREVISTAS"
+  - "recursos/ROADMAP-90-DIAS"
 ---
 
-# El Semáforo de Lanzamiento: ¿Cuándo estoy listo?
+
+# ¿Cuándo estoy listo para trabajar en ciberseguridad?
 
 ## Objetivo de esta Guía
 
@@ -206,3 +222,12 @@ Revisa si tu mente está lista para soportar la presión del mercado:
 5. Un profesional con 3 años de experiencia en soporte IT quiere migrar a ciberseguridad. Usando la rúbrica de autoevaluación, identifica qué áreas probablemente ya domina (puntuación 3-5) y cuáles debe reforzar (puntuación 1-2). Propón un plan de 90 días específico para este perfil.
 
 6. Un estudiante ha completado 10 certificaciones de plataformas online (Coursera, Udemy) pero no tiene ningún proyecto documentado ni experiencia práctica. El estudiante siente que está listo porque tiene "certificados". Aplica el concepto de "Arquitecto Teórico vs Albañil Práctico" para explicarle por qué sus certificaciones sin portafolio probablemente no serán suficientes para pasar una entrevista técnica.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [CV y LinkedIn para ciberseguridad: plantilla, palabras clave y errores comunes](./CV-LINKEDIN.md)
+- [Portafolio de ciberseguridad: proyectos y laboratorio casero que sí cuentan](./PROYECTOS-PORTAFOLIO.md)
+- [Entrevista técnica de ciberseguridad: preguntas frecuentes y cómo responder](./ENTREVISTAS.md)
+- [Roadmap Inicial de 90 Días](../recursos/ROADMAP-90-DIAS.md)

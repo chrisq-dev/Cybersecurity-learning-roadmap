@@ -1,11 +1,12 @@
 ---
-title: "Fundamentos de Wi-Fi: El Megáfono Invisible"
+title: "Seguridad Wi-Fi: cómo funcionan los ataques y cómo proteger la red"
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
 ---
 
-# Fundamentos de Wi-Fi: El Megáfono Invisible
+
+# Seguridad Wi-Fi: cómo funcionan los ataques y cómo proteger la red
 
 ## Objetivo de esta Guía
 

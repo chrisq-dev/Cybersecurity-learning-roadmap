@@ -1,11 +1,12 @@
 ---
-title: "El Checklist de Aplicación: Protocolo de Despegue"
+title: "Cómo aplicar a vacantes de ciberseguridad: checklist paso a paso"
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
 ---
 
-# El Checklist de Aplicación: Protocolo de Despegue
+
+# Cómo aplicar a vacantes de ciberseguridad: checklist paso a paso
 
 ## Objetivo de esta Guía
 

@@ -1,11 +1,24 @@
 ---
-title: "Hackeando la Entrevista Técnica"
+title: "Entrevista técnica de ciberseguridad: preguntas frecuentes y cómo responder"
+description: "Entrevista técnica de ciberseguridad: preguntas frecuentes, cómo razonar en voz alta, ejercicios prácticos y preguntas para hacer al equipo."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework, ENISA ECSF y marcos técnicos citados en las preguntas consultados el 2026-12-30"
+official_sources:
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  - title: "ENISA European Cybersecurity Skills Framework (ECSF)"
+    url: "https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf"
+related:
+  - "empleabilidad/CV-LINKEDIN"
+  - "empleabilidad/EMPLEO-READY"
+  - "empleabilidad/CHECKLIST-APLICAR"
 ---
 
-# Hackeando la Entrevista Técnica
+
+# Entrevista técnica de ciberseguridad: preguntas frecuentes y cómo responder
 
 ## Objetivo de esta Guía
 
@@ -219,3 +232,11 @@ Revisa si puedes asegurar tu primer empleo:
 5. Durante la entrevista, el CISO te pregunta: "Describe cómo investigarías una alerta de conexión saliente sospechosa desde un endpoint interno a las 3:00 AM a una IP en un país de alto riesgo." Construye una respuesta completa usando el formato STAR, detallando qué herramientas usarías en cada paso (SIEM, EDR, Threat Intelligence, análisis de procesos, verificación de integridad de archivos).
 
 6. Te preguntan en la entrevista: "En tu opinión, ¿cuál es la vulnerabilidad más crítica en las empresas hoy en día?" Redacta una respuesta madura que muestre entendimiento técnico, conciencia del negocio y perspectiva de Blue Team. Debe incluir: mención de un vector específico, marco de referencia (MITRE, OWASP), e impacto en el negocio medible.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [CV y LinkedIn para ciberseguridad: plantilla, palabras clave y errores comunes](./CV-LINKEDIN.md)
+- [¿Cuándo estoy listo para trabajar en ciberseguridad?](./EMPLEO-READY.md)
+- [Cómo aplicar a vacantes de ciberseguridad: checklist paso a paso](./CHECKLIST-APLICAR.md)

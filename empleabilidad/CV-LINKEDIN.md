@@ -1,11 +1,26 @@
 ---
-title: "CV y LinkedIn: El Pitch de Ventas"
+title: "CV y LinkedIn para ciberseguridad: plantilla, palabras clave y errores comunes"
+description: "CV y LinkedIn para ciberseguridad: estructura, palabras clave ATS, logros medibles, perfil visible y errores que descartan buenos candidatos."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework, ENISA ECSF y criterios de reclutamiento técnico consultados el 2026-12-30"
+official_sources:
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  - title: "ENISA European Cybersecurity Skills Framework (ECSF)"
+    url: "https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf"
+  - title: "CISA/NICCS Cyber Career Pathways Tool"
+    url: "https://niccs.cisa.gov/workforce-development/cyber-career-pathways-tool"
+related:
+  - "empleabilidad/ENTREVISTAS"
+  - "empleabilidad/PROYECTOS-PORTAFOLIO"
+  - "empleabilidad/CHECKLIST-APLICAR"
 ---
 
-# CV y LinkedIn: El Pitch de Ventas
+
+# CV y LinkedIn para ciberseguridad: plantilla, palabras clave y errores comunes
 
 ## Objetivo de esta Guía
 
@@ -338,3 +353,11 @@ Revisa si tu propuesta comercial está lista:
 5. Un profesional tiene 7 años de experiencia en desarrollo de software y quiere pivotear a ciberseguridad. Traduce estas 3 habilidades de desarrollo a lenguaje de seguridad usando el formato Acción + Herramienta + Impacto: (a) "Revisé código en GitHub", (b) "Configuré pipelines de CI/CD en Jenkins", (c) "Administré bases de datos PostgreSQL". Reescribe cada una como viñeta de CV de ciberseguridad.
 
 6. Un estudiante pública contenido técnico en LinkedIn 3 veces por semana durante 2 meses sin obtener ninguna oferta laboral directa de esas publicaciones. El estudiante considera que "publicar no funciona". Explica por qué esta conclusión es incorrecta, detallando los beneficios indirectos de la estrategia de contenido: (a) posicionamiento en búsquedas OSINT, (b) construcción de autoridad, (c) networking pasivo, (d) material de conversación en entrevistas. ¿Cuál es el horizonte temporal realista para ver resultados de esta estrategia?
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Entrevista técnica de ciberseguridad: preguntas frecuentes y cómo responder](./ENTREVISTAS.md)
+- [Portafolio de ciberseguridad: proyectos y laboratorio casero que sí cuentan](./PROYECTOS-PORTAFOLIO.md)
+- [Cómo aplicar a vacantes de ciberseguridad: checklist paso a paso](./CHECKLIST-APLICAR.md)

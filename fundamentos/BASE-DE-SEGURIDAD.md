@@ -1,9 +1,24 @@
 ---
 title: "Base de Seguridad: El Arte de Gestionar Riesgos"
+description: "Base de seguridad: confidencialidad, integridad y disponibilidad, gestión de riesgos, amenazas, controles y ejemplos para pensar como defensor."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST CSF 2.0, NIST SP 800-30 Rev. 1 y CISA consultados el 2026-12-30"
+official_sources:
+  - title: "NIST Cybersecurity Framework 2.0"
+    url: "https://www.nist.gov/cyberframework"
+  - title: "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments"
+    url: "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  - title: "CISA: What is Cybersecurity?"
+    url: "https://www.cisa.gov/news-events/news/what-cybersecurity"
+related:
+  - "fundamentos/IDENTIDAD-PERMISOS"
+  - "grc/FUNDAMENTOS-GRC"
+  - "redes-cisco/FUNDAMENTOS-REDES"
 ---
+
 
 # Base de Seguridad: El Arte de Gestionar Riesgos
 
@@ -490,3 +505,11 @@ Puedes decir que entiendes la base de la seguridad si puedes responder estas pre
 10. En el ataque a Capital One (2019), varias fallas de seguridad que parecían de riesgo bajo se combinaron para permitir una fuga de datos masiva. Identifica tres de esas fallas y explica como su combinación fue más peligrosa que cada una por separado.
 
 ---
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Identidad y Permisos: Quien Eres y Que Puedes Hacer](./IDENTIDAD-PERMISOS.md)
+- [Fundamentos de GRC: El Inspector del Casino](../grc/FUNDAMENTOS-GRC.md)
+- [Fundamentos de Redes: Lo que nadie te explica sobre como viajan los datos](../redes-cisco/FUNDAMENTOS-REDES.md)

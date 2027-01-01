@@ -1,18 +1,25 @@
 ---
 title: "Protégete en internet"
+description: "Protégete en internet sin tecnicismos: prioridades para cuentas, dispositivos, dinero y privacidad, con medidas concretas y planes de acción."
 level: "inicial"
 content_type: "guia"
-updated: "2026-06-29"
-reviewed: "2026-06-29"
-reviewed_against: "CISA Secure Our World, NIST Digital Identity Guidelines, FTC consumer guidance"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "CISA Secure Our World, NIST Digital Identity Guidelines 800-63-4 y FTC consultados el 2026-12-30"
 official_sources:
   - title: "CISA Secure Our World"
     url: "https://www.cisa.gov/secure-our-world"
-  - title: "NIST Digital Identity Guidelines"
+  - title: "NIST Digital Identity Guidelines (SP 800-63-4)"
     url: "https://pages.nist.gov/800-63-4/"
   - title: "FTC Consumer Advice"
     url: "https://consumer.ftc.gov/"
+related:
+  - "seguridad-personal/CUENTAS-Y-CONTRASENAS"
+  - "seguridad-personal/PRIVACIDAD-DIARIA"
+  - "seguridad-personal/ESTAFAS-WHATSAPP-SMS"
+  - "seguridad-personal/ENLACES-FALSOS"
 ---
+
 
 # Protégete en internet
 
@@ -215,3 +222,12 @@ Una vez al mes:
 - confirma que tus backups siguen funcionando.
 
 Seguridad personal no es una tarea única. Es mantenimiento ligero y constante.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Cuentas, contraseñas y passkeys](./CUENTAS-Y-CONTRASENAS.md)
+- [Privacidad diaria sin paranoia](./PRIVACIDAD-DIARIA.md)
+- [Estafas por WhatsApp y SMS: cómo detectarlas y qué hacer](./ESTAFAS-WHATSAPP-SMS.md)
+- [Cómo saber si un enlace es seguro antes de hacer clic](./ENLACES-FALSOS.md)

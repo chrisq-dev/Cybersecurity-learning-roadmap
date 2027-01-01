@@ -1,9 +1,28 @@
 ---
 title: "Plataformas de Práctica"
+description: "Plataformas de práctica para ciberseguridad: TryHackMe, Hack The Box, PortSwigger, LetsDefend y labs caseros, con cuándo usar cada una."
 level: "referencia"
 content_type: "recurso"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "Sitios oficiales de TryHackMe, Hack The Box, PortSwigger, LetsDefend y Blue Team Labs Online consultados el 2026-12-30"
+official_sources:
+  - title: "TryHackMe"
+    url: "https://tryhackme.com/"
+  - title: "Hack The Box"
+    url: "https://www.hackthebox.com/"
+  - title: "PortSwigger Web Security Academy"
+    url: "https://portswigger.net/web-security"
+  - title: "LetsDefend"
+    url: "https://letsdefend.io/"
+  - title: "Blue Team Labs Online"
+    url: "https://blueteamlabs.online/"
+related:
+  - "laboratorios/HOME-LAB"
+  - "recursos/ROADMAP-90-DIAS"
+  - "recursos/CURSOS-Y-CERTIFICACIONES"
 ---
+
 
 # Plataformas de Práctica
 
@@ -218,3 +237,11 @@ Si quieres pentesting ético:
 Práctica donde está permitido.
 
 Una plataforma de práctica existe para que aprendas sin afectar a nadie. No lleves técnicas fuera de esos entornos sin permiso explícito.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Cómo montar un laboratorio casero de ciberseguridad sin gastar](../laboratorios/HOME-LAB.md)
+- [Roadmap Inicial de 90 Días](./ROADMAP-90-DIAS.md)
+- [Cursos y Certificaciones Recomendadas](./CURSOS-Y-CERTIFICACIONES.md)
