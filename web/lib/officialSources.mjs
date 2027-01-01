@@ -363,6 +363,20 @@ export const OFFICIAL_SOURCES = {
       "url": "https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf"
     }
   ],
+  "laboratorios": [
+    {
+      "title": "OWASP Juice Shop",
+      "url": "https://owasp.org/www-project-juice-shop/"
+    },
+    {
+      "title": "Wazuh Documentation",
+      "url": "https://documentation.wazuh.com/current/index.html"
+    },
+    {
+      "title": "Oracle VirtualBox User Manual",
+      "url": "https://www.virtualbox.org/manual/"
+    }
+  ],
   "recursos": [
     {
       "title": "NIST NICE Framework",

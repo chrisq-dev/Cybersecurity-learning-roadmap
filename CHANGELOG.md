@@ -4,6 +4,8 @@
 
 ### Añadido
 
+- 22 guías nuevas (147 en total), incluida la sección de laboratorios con HOME-LAB, Juice Shop y Wazuh.
+- Bloque de guías relacionadas al final de cada artículo y validación de `description` y `related` en el frontmatter.
 - Catálogo público `/guias` con búsqueda server-side, filtros y agrupación en 10 áreas.
 - Página 404 real, enlace de salto al contenido y pie de página con licencias.
 - Validación de cobertura de `PAGE_ORDER`, `STUDY_ORDER`, áreas, Dockerfile y `INICIO-AQUI.md`.
@@ -11,6 +13,8 @@
 
 ### Cambiado
 
+- Revisión editorial de 25 guías con descripciones curadas, fuentes oficiales, fechas de revisión y títulos optimizados para búsqueda.
+- Comparativa de certificaciones para LatAm actualizada en `CURSOS-Y-CERTIFICACIONES.md`.
 - La sección de seguridad personal pasó a formar parte del índice, la navegación y el Dockerfile.
 - El buscador usa un índice en memoria del servidor y conserva el contenido de los bloques de código.
 - Se actualizó Next.js y `eslint-config-next` a 16.4.3.

@@ -1,20 +1,28 @@
 ---
 title: "Cursos y Certificaciones Recomendadas"
+description: "Cursos y certificaciones de ciberseguridad comparados: Security+, eJPT, Google Cybersecurity, CCNA y fundamentos cloud, con criterios para elegir."
 level: "referencia"
 content_type: "recurso"
-updated: "2026-06-29"
-reviewed: "2026-06-28"
-reviewed_against: "Páginas oficiales de los proveedores consultadas el 2026-06-28"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "Páginas oficiales de CompTIA, ISC2, INE Security, Cisco, Microsoft y Coursera consultadas el 2026-12-30"
 official_sources:
   - title: "CompTIA Security+"
     url: "https://www.comptia.org/en-us/certifications/security/"
-  - title: "ISC2 Certified in Cybersecurity"
+  - title: "ISC2 Certified in Cybersecurity (CC)"
     url: "https://www.isc2.org/certifications/cc"
-  - title: "Microsoft Security Operations Analyst"
-    url: "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/"
-  - title: "OffSec PEN-200 / OSCP"
-    url: "https://www.offsec.com/courses/pen-200/"
+  - title: "INE Security: eJPT Certification"
+    url: "https://security.ine.com/certifications/ejpt-certification/"
+  - title: "Cisco CCNA"
+    url: "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+  - title: "Google Cybersecurity Professional Certificate"
+    url: "https://www.coursera.org/professional-certificates/google-cybersecurity"
+related:
+  - "recursos/PLATAFORMAS-DE-PRACTICA"
+  - "empleabilidad/MAPA-DE-SKILLS"
+  - "recursos/ROADMAP-90-DIAS"
 ---
+
 
 # Cursos y Certificaciones Recomendadas
 
@@ -229,6 +237,18 @@ Hoy en día casi todo esta en la nube. Ignorar cloud es como ser mecánico y no 
 
 Fuente oficial: [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 
+### Microsoft AZ-900: Azure Fundamentals
+
+**Para quién sirve:** personas que quieren entender los conceptos básicos de Azure, la nube y los modelos de servicio antes de especializarse.
+
+**Cuándo tomarlo:** al inicio de una ruta cloud o si tu mercado laboral pide vocabulario de Microsoft Azure.
+
+**Qué aporta:** conceptos de nube, arquitectura y servicios de Azure, gobernanza y costos.
+
+**Qué no garantiza:** no es una certificación de seguridad avanzada ni reemplaza practicar IAM, logging y diseño seguro.
+
+Fuente oficial: [Microsoft AZ-900: Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
+
 ### Microsoft SC-900
 
 **Para quién sirve:** personas que quieren fundamentos de seguridad, cumplimiento e identidad en Microsoft.
@@ -255,7 +275,7 @@ aquí es donde muchos quieren llegar. Pero ojo: saltarse la base para llegar a p
 
 **Qué no garantiza:** no te vuelve pentester senior.
 
-Fuente oficial: [INE eJPT](https://ine.com/learning/certifications/internal/elearnsecurity-junior-penetration-tester)
+Fuente oficial: [INE Security eJPT](https://security.ine.com/certifications/ejpt-certification/)
 
 ### PNPT
 
@@ -319,6 +339,27 @@ Si estas empezando y no elegir, te dejó una ruta que funciona. No es la única,
 
 No tomes todo al mismo tiempo. Elige una ruta principal y una secundaria.
 
+## Comparativa actualizada para LatAm
+
+Esta tabla resume las opciones que más se consultan al buscar un primer empleo o una transición desde soporte, desarrollo o redes. Los precios, promociones y requisitos cambian por país y por temporada: úsalos como orden de magnitud y confirma siempre en la página oficial antes de pagar.
+
+| Certificación o curso | Rol al que apunta | Nivel | Práctica incluida | Costo orientativo | Cuándo elegirla |
+|---|---|---|---|---|---|
+| Google Cybersecurity Professional Certificate | Analista SOC junior, soporte de seguridad | Inicial | Labs guiados y proyecto de portafolio | Suscripción mensual baja frente a exámenes internacionales | Si necesitas estructura, inglés básico y un primer portafolio guiado |
+| ISC2 Certified in Cybersecurity (CC) | Fundamentos de seguridad, analista junior | Inicial | Preguntas y laboratorios básicos según el programa | Examen pago; ISC2 suele publicar promociones y becas | Si quieres un sello reconocido de fundamentos con costo menor que Security+ |
+| CompTIA Security+ | Analista SOC, administrador de seguridad junior | Inicial-intermedio | Sin laboratorio oficial obligatorio | Examen internacional de gama media | Si las vacantes de tu mercado lo piden de forma explícita |
+| Cisco CCNA | Redes, infraestructura, seguridad de red | Intermedio | Simuladores y práctica de laboratorio recomendada | Examen internacional de gama media | Si redes es tu base o quieres diferenciarte en infraestructura |
+| INE Security eJPT | Pentesting junior, seguridad ofensiva | Inicial-intermedio | Examen práctico en laboratorio | Examen internacional de gama media-baja | Si ya tienes base de redes, Linux y web y quieres una primera prueba práctica |
+| Microsoft AZ-900 | Fundamentos de Azure y nube | Inicial | Preguntas y ejercicios guiados | Examen internacional económico | Si tu mercado pide Azure o quieres entender la nube antes de profundizar |
+| AWS Certified Cloud Practitioner | Fundamentos de AWS y nube | Inicial | Preguntas y ejercicios guiados | Examen internacional económico | Si quieres vocabulario cloud y una puerta de entrada a AWS |
+
+### Cómo leer costos y becas desde LatAm
+
+- **Tipo de cambio y impuestos:** un examen de 300 USD puede cambiar mucho de precio en moneda local. Presupuesta con margen y revisa si tu país tiene impuestos adicionales o descuentos regionales.
+- **Becas y programas gratuitos:** revisa convocatorias de ISC2, Cisco Networking Academy, Coursera (ayuda económica), Microsoft Learn Student Ambassadors y programas públicos de tu país antes de pagar.
+- **Costo total, no solo examen:** suma curso, laboratorio, reintento y tiempo de estudio. Un curso gratuito con laboratorios propios suele dar más evidencia que un examen caro sin práctica.
+- **Valor para el empleo:** en LatAm muchas vacantes junior piden una certificación como filtro, pero la entrevista técnica se gana con fundamentos, laboratorios documentados y capacidad de explicar decisiones. No compres una certificación para compensar la falta de práctica.
+
 ## Cómo Decidir Si Vale La Pena
 
 Antes de pagar cientos de dólares por una certificación, haz un análisis corporativo de tu perfil:
@@ -330,3 +371,11 @@ Antes de pagar cientos de dólares por una certificación, haz un análisis corp
 - ¿El Retorno de Inversión (ROI) justifica el gasto en mi etapa actual?
 
 Si no puedes responder esas preguntas, detente. Construir un proyecto práctico en tu computadora es casi siempre mejor inversión que comprar un examen por ansiedad.
+
+## Sigue aprendiendo
+
+Estas guías amplían o conectan con los conceptos de esta página:
+
+- [Plataformas de Práctica](./PLATAFORMAS-DE-PRACTICA.md)
+- [Habilidades y certificaciones por rol en ciberseguridad](../empleabilidad/MAPA-DE-SKILLS.md)
+- [Roadmap Inicial de 90 Días](./ROADMAP-90-DIAS.md)

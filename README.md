@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/chrisq-dev/Cybersecurity-learning-roadmap/actions/workflows/ci.yml/badge.svg)](https://github.com/chrisq-dev/Cybersecurity-learning-roadmap/actions/workflows/ci.yml)
 
-Tu hoja de ruta para aprender ciberseguridad en español sin perderte. **125 guías · 10 áreas · 100% en español.**
+Tu hoja de ruta para aprender ciberseguridad en español sin perderte. **147 guías · 10 áreas · 100% en español.**
 
 ## La filosofía de esta guía
 

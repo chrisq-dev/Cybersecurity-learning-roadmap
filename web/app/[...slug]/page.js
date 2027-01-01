@@ -1,4 +1,4 @@
-import { getMarkdownContent, getContentStructure } from '../../lib/markdown';
+import { getMarkdownContent, getContentStructure, getRelatedGuides } from '../../lib/markdown';
 import MarkdownRenderer from '../../components/MarkdownRenderer';
 import Pagination from '../../components/Pagination';
 import TableOfContents from '../../components/TableOfContents';
@@ -49,13 +49,31 @@ export async function generateStaticParams() {
 function extractDescription(content) {
   if (!content) return null;
   const plain = content
-    .replace(/^#+\s.*/gm, '')       // quitar headings
-    .replace(/\*\*|__|`{1,3}/g, '') // quitar markdown inline
+    .replace(/```[\s\S]*?```/g, ' ') // quitar bloques de código
+    .replace(/^#{1,6}\s.*$/gm, ' ') // quitar headings
+    .replace(/^\s*\|.*\|\s*$/gm, ' ') // quitar tablas
+    .replace(/^\s*[-*_]{3,}\s*$/gm, ' ') // quitar separadores
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ') // quitar imágenes
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') // links → texto
-    .replace(/\n+/g, ' ')
+    .replace(/[*_~`>#]/g, '') // quitar markdown inline
+    .replace(/\s+/g, ' ')
     .trim();
-  const first = plain.slice(0, 155).trim();
-  return first.length > 0 ? first : null;
+  if (!plain) return null;
+  if (plain.length <= 155) return plain;
+
+  const candidate = plain.slice(0, 155);
+  const lastSpace = candidate.lastIndexOf(' ');
+  const cut = (lastSpace > 100 ? candidate.slice(0, lastSpace) : candidate)
+    .replace(/[\s,.;:!?¡¿\-–—]+$/u, '');
+  return cut.length > 0 ? `${cut}…` : null;
+}
+
+function resolveDescription(data) {
+  return (
+    String(data.meta?.description || '').trim() ||
+    extractDescription(data.content) ||
+    `Guía de ${data.title} — ciberseguridad en español.`
+  );
 }
 
 export async function generateMetadata({ params }) {
@@ -64,9 +82,7 @@ export async function generateMetadata({ params }) {
   if (!data) notFound();
 
   const pageUrl = `${BASE_URL}/${resolvedParams.slug.join('/')}`;
-  const description =
-    extractDescription(data.content) ||
-    `Guía de ${data.title} — ciberseguridad en español.`;
+  const description = resolveDescription(data);
 
   return {
     title: data.title,
@@ -102,12 +118,20 @@ export default async function Page({ params }) {
 
   const prevPage = currentIndex > 0 ? allPages[currentIndex - 1] : null;
   const nextPage = currentIndex < allPages.length - 1 ? allPages[currentIndex + 1] : null;
+  const description = resolveDescription(data);
+  const folder = resolvedParams.slug.length > 1 ? resolvedParams.slug[0] : "";
+  const relatedGuides = getRelatedGuides(structure, {
+    currentSlug: resolvedParams.slug,
+    folder,
+    related: data.meta?.related,
+    limit: 3,
+  });
 
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     headline: data.title,
-    description: data.meta?.description || `Guía de ${data.title} — ciberseguridad en español.`,
+    description,
     image: `${BASE_URL}${SOCIAL_IMAGE}`,
     author: {
       "@type": "Person",
@@ -127,8 +151,10 @@ export default async function Page({ params }) {
   const updatedDate = formatDate(data.meta?.reviewed || data.meta?.updated);
   const levelLabel = LEVEL_LABELS[data.meta?.level] || data.meta?.level;
   const typeLabel = TYPE_LABELS[data.meta?.content_type] || data.meta?.content_type;
-  const folder = resolvedParams.slug.length > 1 ? resolvedParams.slug[0] : "default";
-  const officialSources = data.meta?.official_sources || OFFICIAL_SOURCES[folder] || OFFICIAL_SOURCES.default;
+  const officialSources =
+    data.meta?.official_sources ||
+    OFFICIAL_SOURCES[folder || "default"] ||
+    OFFICIAL_SOURCES.default;
 
   return (
     <article className="markdown-reader">
@@ -176,6 +202,30 @@ export default async function Page({ params }) {
               ))}
             </ul>
           </section>
+          {relatedGuides.length > 0 && (
+            <section className="related-guides" aria-labelledby="related-guides-title">
+              <h2 id="related-guides-title">Guías relacionadas</h2>
+              <p>Continúa por el mapa con estas guías conectadas con el tema.</p>
+              <div className="related-grid">
+                {relatedGuides.map((guide) => {
+                  const href = `/${guide.slug.join('/')}`;
+                  const guideMeta = [
+                    LEVEL_LABELS[guide.level] || guide.level,
+                    TYPE_LABELS[guide.contentType] || guide.contentType,
+                  ]
+                    .filter(Boolean)
+                    .join(" · ");
+                  return (
+                    <Link key={href} href={href} className="related-card">
+                      {guideMeta && <span className="related-card-meta">{guideMeta}</span>}
+                      <span className="related-card-title">{guide.title}</span>
+                      <span className="related-card-arrow" aria-hidden="true">→</span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </section>
+          )}
           <Pagination prevPage={prevPage} nextPage={nextPage} />
         </div>
         <TableOfContents content={data.content} />

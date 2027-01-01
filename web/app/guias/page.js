@@ -3,11 +3,14 @@ import { getContentStructure } from '../../lib/markdown';
 import { AREAS, getAreaForFolder } from '../../lib/areas';
 
 const BASE_URL = 'https://cbsdev.lat';
+const TOTAL_GUIDES = getContentStructure().reduce(
+  (total, category) => total + category.pages.length,
+  0
+);
 
 export const metadata = {
   title: 'Todas las guías de ciberseguridad',
-  description:
-    'Explora y busca las 125 guías de ciberseguridad en español: fundamentos, redes, Linux, OWASP, blue team, cloud, IA, GRC y carrera.',
+  description: `Explora y busca las ${TOTAL_GUIDES} guías de ciberseguridad en español: fundamentos, redes, Linux, OWASP, blue team, cloud, IA, GRC y carrera.`,
   alternates: { canonical: `${BASE_URL}/guias` },
   openGraph: {
     title: 'Todas las guías de ciberseguridad | cbsdev.lat',

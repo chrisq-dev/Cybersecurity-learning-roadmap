@@ -1,9 +1,22 @@
 ---
 title: "Inicio Aquí"
+description: "Punto de partida de cbsdev.lat: cómo usar el mapa de ciberseguridad, qué rutas seguir y cómo conectar fundamentos, práctica y carrera."
 level: "inicial"
 content_type: "ruta"
-updated: "2026-06-29"
+updated: "2026-12-30"
+reviewed: "2026-12-30"
+reviewed_against: "NIST NICE Framework y estructura editorial de cbsdev.lat consultados el 2026-12-30"
+official_sources:
+  - title: "NIST NICE Framework"
+    url: "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+  - title: "CISA Cybersecurity Education and Career Development"
+    url: "https://www.cisa.gov/cybersecurity-education-career-development"
+related:
+  - "seguridad-personal/PROTEGETE-EN-INTERNET"
+  - "fundamentos/COMPUTACION-BASICA"
+  - "recursos/COMO-USAR-ESTA-GUIA"
 ---
+
 
 # Inicio Aquí
 
@@ -27,15 +40,15 @@ La ciberseguridad no es una disciplina que se aprenda de forma lineal. No existe
 
 ### Qué es esta web
 
-Es una colección de guías conceptuales que cubren la mayoría de las áreas de la ciberseguridad moderna. Cada guía está escrita con un enfoque en la comprensión profunda de los conceptos, no en la ejecución de comandos o la configuración de herramientas. El objetivo es que entiendas qué son las cosas, por qué existen, cómo fallan y cómo se relacionan con el ecosistema más amplio de la seguridad de la información.
+Es una colección de guías conceptuales que cubren la mayoría de las áreas de la ciberseguridad moderna. La mayoría de las guías están escritas con un enfoque en la comprensión profunda de los conceptos, no solo en la ejecución de comandos o la configuración de herramientas. El objetivo es que entiendas qué son las cosas, por qué existen, cómo fallan y cómo se relacionan con el ecosistema más amplio de la seguridad de la información. Además, la sección de laboratorios ofrece prácticas guiadas para aplicar esos conceptos en entornos propios o autorizados.
 
 La web cubre las siguientes áreas: fundamentos técnicos de computación, sistemas operativos y redes; criptografía y sus aplicaciones; seguridad ofensiva y defensiva; respuesta a incidentes y threat hunting; gobierno, riesgo y cumplimiento; seguridad en la nube, aplicaciones, APIs, contenedores y dispositivos móviles; ingeniería social y OSINT; malware y forénsica; privacidad; seguridad en IA; cultura hacker y profesional; y empleabilidad en ciberseguridad.
 
-Cada una de estas áreas se aborda desde una perspectiva conceptual. No encontrarás listas de comandos para ejecutar ni recetas de configuración. Encontrarás explicaciones de por qué esos comandos existen, qué problema resuelven y cómo encajan en el panorama general de la seguridad.
+Cada una de estas áreas se aborda primero desde una perspectiva conceptual. En las guías encontrarás explicaciones de por qué existen las herramientas, qué problema resuelven y cómo encajan en el panorama general de la seguridad; en los laboratorios y guías prácticas verás cómo aplicar esa base con comandos y configuraciones en entornos controlados.
 
 ### Qué no es esta web
 
-No es un curso paso a paso. No es un manual de herramientas. No es una guía para aprobar un examen de certificación. No es un curso con laboratorios guiados; algunas guías incluyen ejercicios conceptuales y prácticas sugeridas para entornos legales y controlados. No es un sustituto de la experiencia práctica.
+No es un curso rígido paso a paso ni una guía para aprobar un examen de certificación. Tampoco sustituye la experiencia práctica: las guías conceptuales explican por qué funcionan las cosas y la sección de laboratorios propone prácticas guiadas para entornos propios o autorizados. No es un manual completo de cada herramienta, aunque incluye guías prácticas de las más usadas.
 
 Lo que ofrece es el contexto conceptual que necesitas para dar sentido a todo lo demás: las herramientas que usarás, las certificaciones que estudiarías, las prácticas que verás en la industria y los incidentes que leerás en las noticias. Es el mapa que te permite entender el territorio antes de recorrerlo.
 
@@ -54,6 +67,12 @@ No necesitas conocer todos los distritos a la perfección antes de moverte por l
 Cada guía en esta web sigue una estructura consistente: una primera capa con el objetivo, la analogía central y el concepto fundamental para cualquier lector; una segunda capa con profundización que incluye contexto histórico, casos de estudio reales y modos de fallo comunes; y una tercera capa con conexiones a otras guías y un criterio de dominio con preguntas para autoevaluarte.
 
 Existen tres tipos de archivos. Las guías técnicas son el cuerpo principal y siguen la estructura de tres capas. Los glosarios son listas de términos con definiciones expandidas que incluyen contexto corporativo y origen histórico. Los playbooks son guías de referencia rápida para respuesta a incidentes, concisos y operativos, que siguen el ciclo PICERL.
+
+---
+
+## Laboratorios prácticos
+
+Además de las guías conceptuales, el mapa incluye una sección de laboratorios para llevar la teoría a un entorno propio y autorizado. Empieza por [HOME-LAB.md](laboratorios/HOME-LAB.md) para montar tu laboratorio con poco presupuesto, continúa con [LAB-WEB-JUICE-SHOP.md](laboratorios/LAB-WEB-JUICE-SHOP.md) para practicar seguridad web y construye tu primer [LAB-SOC-WAZUH.md](laboratorios/LAB-SOC-WAZUH.md) para generar y analizar alertas. No son requisitos para leer las guías, pero sí la mejor forma de convertir conceptos en evidencia para tu portafolio.
 
 ---
 
@@ -331,7 +350,7 @@ Destino para perfiles de forénsica y malware analysis. Se conecta con blue team
 
 Cubren el contexto humano: la cultura hacker, las comunidades profesionales y el desarrollo de carrera.
 
-Cultura incluye CULTURA-TECH-Y-CIBERSEGURIDAD.md (historia, cultura hacker), Ética-HACKER-Y-OPEN-SOURCE.md (marco ético, open source), INSPIRACION-MR-ROBOT.md (conexiones con la serie), COMO-VER-MR-ROBOT.md (guía de visión crítica) y TEAMS-Y-HATS.md (roles y equipos de seguridad). Empleabilidad incluye RUTA-TRABAJO.md, CV-LINKEDIN.md, ENTREVISTAS.md, MAPA-DE-SKILLS.md, RUTAS-POR-ROL.md, PROYECTOS-PORTAFOLIO.md, CHECKLIST-APLICAR.md y EMPLEO-READY.md.
+Cultura incluye CULTURA-TECH-Y-CIBERSEGURIDAD.md (historia, cultura hacker), Ética-HACKER-Y-OPEN-SOURCE.md (marco ético, open source), INSPIRACION-MR-ROBOT.md (conexiones con la serie), COMO-VER-MR-ROBOT.md (guía de visión crítica) y TEAMS-Y-HATS.md (roles y equipos de seguridad). Empleabilidad incluye RUTA-TRABAJO.md, CV-LINKEDIN.md, ENTREVISTAS.md, MAPA-DE-SKILLS.md, RUTAS-POR-ROL.md, PROYECTOS-PORTAFOLIO.md, CHECKLIST-APLICAR.md y EMPLEO-READY.md. La sección de laboratorios incluye [HOME-LAB.md](laboratorios/HOME-LAB.md), [LAB-WEB-JUICE-SHOP.md](laboratorios/LAB-WEB-JUICE-SHOP.md) y [LAB-SOC-WAZUH.md](laboratorios/LAB-SOC-WAZUH.md).
 
 ## Casos de Estudio Relevantes
 

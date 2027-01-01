@@ -56,6 +56,7 @@ COPY --from=builder --chown=nextjs:nodejs /app/glosario /app/glosario
 COPY --from=builder --chown=nextjs:nodejs /app/grc /app/grc
 COPY --from=builder --chown=nextjs:nodejs /app/identity-access /app/identity-access
 COPY --from=builder --chown=nextjs:nodejs /app/iot-ot-security /app/iot-ot-security
+COPY --from=builder --chown=nextjs:nodejs /app/laboratorios /app/laboratorios
 COPY --from=builder --chown=nextjs:nodejs /app/linux /app/linux
 COPY --from=builder --chown=nextjs:nodejs /app/malware-basico /app/malware-basico
 COPY --from=builder --chown=nextjs:nodejs /app/mobile-security /app/mobile-security

@@ -1833,6 +1833,85 @@ blockquote p + p {
   font-size: 0.95rem;
 }
 
+.related-guides {
+  margin-top: 2.5rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.related-guides h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.4rem, 2.6vw, 1.75rem);
+  letter-spacing: -0.03em;
+}
+
+.related-guides > p {
+  margin: 0 0 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.related-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background: var(--bg-card);
+  text-decoration: none;
+  transition: border-color var(--transition-fast), transform var(--transition-fast), background var(--transition-fast);
+}
+
+.related-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-card);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.related-card-meta {
+  color: var(--text-muted);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.related-card-title {
+  padding-right: 1.35rem;
+  color: var(--text-main);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.related-card-arrow {
+  position: absolute;
+  top: 0.95rem;
+  right: 0.95rem;
+  color: var(--accent);
+  transition: transform var(--transition-fast);
+}
+
+.related-card:hover .related-card-arrow {
+  transform: translateX(3px);
+}
+
+@media (max-width: 900px) {
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ── Pagination ─────────────────────────────────── */
 .pagination-grid {
   display: grid;

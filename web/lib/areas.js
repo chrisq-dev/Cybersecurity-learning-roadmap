@@ -136,7 +136,7 @@ export const AREAS = [
     id: 'recursos',
     title: 'Recursos y cultura',
     description: 'Orientación para estudiar, practicar y conectar la ciberseguridad con su cultura.',
-    folders: ['recursos', 'cultura-geek'],
+    folders: ['recursos', 'cultura-geek', 'laboratorios'],
     featured: [
       'recursos/como-usar-esta-guia',
       'recursos/roadmap-90-dias',
@@ -144,6 +144,8 @@ export const AREAS = [
       'recursos/cursos-y-certificaciones',
       'cultura-geek/inspiracion-mr-robot',
       'cultura-geek/cultura-tech-y-ciberseguridad',
+      'laboratorios/home-lab',
+      'laboratorios/lab-soc-wazuh',
     ],
   },
 ];

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { parseFrontmatter } from './frontmatter.mjs';
+import { getAreaForFolder } from './areas.js';
 
 const ROOT_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), '..');
 
@@ -38,6 +39,9 @@ export const PAGE_ORDER = {
     'PRIVACIDAD-DIARIA',
     'CELULAR-Y-DISPOSITIVOS',
     'ESTAFAS-CON-IA',
+    'ESTAFAS-WHATSAPP-SMS',
+    'ENLACES-FALSOS',
+    'ADULTOS-MAYORES',
     'SI-TE-HACKEARON',
     'FAMILIA-Y-USUARIOS-NO-TECNICOS',
   ],
@@ -46,28 +50,45 @@ export const PAGE_ORDER = {
   'redes-cisco': ['FUNDAMENTOS-REDES', 'MODELO-OSI-TCPIP', 'IP-SUBNETTING', 'DNS-DHCP-NAT', 'SWITCHING-VLANS-ACLS'],
   linux: ['FUNDAMENTOS-LINUX', 'COMANDOS-BASICOS', 'PERMISOS-USUARIOS', 'PROCESOS-SERVICIOS-LOGS', 'HARDENING-BASICO'],
   'windows-ad': ['FUNDAMENTOS-WINDOWS-AD', 'WINDOWS-BASICO', 'POWERSHELL-EVENTOS', 'ACTIVE-DIRECTORY'],
-  programacion: ['FUNDAMENTOS-PYTHON-SEGURIDAD', 'PYTHON-BASICO', 'LOGS-JSON-CSV-APIS'],
-  'web-owasp': ['FUNDAMENTOS-WEB', 'HTTP', 'AUTENTICACION-AUTORIZACION', 'OWASP-TOP-10', 'SQL-INJECTION', 'XSS', 'CSRF', 'SSRF', 'FILE-UPLOAD'],
-  'blue-team': ['FUNDAMENTOS-BLUE-TEAM', 'LOGS-Y-ALERTAS', 'SIEM-MITRE', 'SIGMA-YARA', 'DETECTION-ENGINEERING', 'THREAT-HUNTING', 'RESPUESTA-INCIDENTES'],
-  'security-teams': ['TEAMS-Y-HATS'],
+  programacion: [
+    'FUNDAMENTOS-PYTHON-SEGURIDAD',
+    'PYTHON-BASICO',
+    'BASH-SEGURIDAD',
+    'POWERSHELL-ANALISTAS',
+    'PYTHON-SCRIPTS-ANALISTA',
+    'LOGS-JSON-CSV-APIS',
+  ],
+  'web-owasp': ['FUNDAMENTOS-WEB', 'HTTP', 'AUTENTICACION-AUTORIZACION', 'OWASP-TOP-10', 'SQL-INJECTION', 'XSS', 'CSRF', 'SSRF', 'FILE-UPLOAD', 'BURP-SUITE'],
+  'blue-team': [
+    'FUNDAMENTOS-BLUE-TEAM',
+    'LOGS-Y-ALERTAS',
+    'SIEM-MITRE',
+    'SIGMA-YARA',
+    'DETECTION-ENGINEERING',
+    'THREAT-HUNTING',
+    'DIA-A-DIA-SOC-N1',
+    'TRIAGE-DE-ALERTAS',
+    'RESPUESTA-INCIDENTES',
+  ],
+  'security-teams': ['TEAMS-Y-HATS', 'PURPLE-TEAM', 'CERT-Y-CSIRT'],
   'cloud-security': ['FUNDAMENTOS-CLOUD', 'IAM-STORAGE-LOGGING', 'IAM-AVANZADO', 'AWS-AZURE-GCP'],
   'iot-ot-security': ['FUNDAMENTOS-IOT', 'SCADA-Y-OT', 'HARDWARE-HACKING'],
   'osint-cti': ['FUNDAMENTOS-OSINT', 'THREAT-INTELLIGENCE', 'HERRAMIENTAS-Y-PRIVACIDAD'],
   'mobile-security': ['FUNDAMENTOS-MOBILE', 'REVERSE-ENGINEERING', 'OWASP-MOBILE-TOP-10'],
-  'ai-security': ['FUNDAMENTOS-IA', 'OWASP-TOP-10-LLM', 'IA-EN-DEFENSA'],
+  'ai-security': ['FUNDAMENTOS-IA', 'OWASP-TOP-10-LLM', 'PROMPT-INJECTION-PRACTICO', 'IA-EN-DEFENSA'],
   'api-security': ['FUNDAMENTOS-API', 'RIESGOS-CONTROLES'],
   'appsec-devsecops': ['FUNDAMENTOS-APPSEC', 'DEVSECOPS'],
   'vulnerability-management': ['FUNDAMENTOS', 'PRIORIZACION-Y-CVSS'],
-  'network-security': ['FIREWALLS-IDS-IPS', 'VPN-PROXY-SEGMENTACION'],
+  'network-security': ['FIREWALLS-IDS-IPS', 'VPN-PROXY-SEGMENTACION', 'NMAP', 'WIRESHARK'],
   'endpoint-security': ['EDR-ANTIVIRUS-HARDENING', 'TELEMETRIA-ENDPOINT'],
   'database-security': ['FUNDAMENTOS-DB', 'PERMISOS-AUDITORIA'],
-  'wireless-security': ['FUNDAMENTOS-WIFI'],
+  'wireless-security': ['FUNDAMENTOS-WIFI', 'WPA2-WPA3-AUDITORIA-WIFI', 'WIFI-CORPORATIVO-8021X'],
   'identity-access': ['IAM-CORPORATIVO', 'PAM'],
   'containers-kubernetes': ['CONTENEDORES', 'KUBERNETES-SEGURIDAD'],
   'security-architecture': ['FUNDAMENTOS-ARQUITECTURA', 'ZERO-TRUST'],
   grc: ['FUNDAMENTOS-GRC', 'RIESGO-CONTROLES'],
-  privacy: ['FUNDAMENTOS-PRIVACIDAD'],
-  'email-security': ['FUNDAMENTOS-EMAIL', 'GATEWAYS-Y-FILTROS'],
+  privacy: ['FUNDAMENTOS-PRIVACIDAD', 'PRIVACIDAD-DATOS-MEXICO', 'PRIVACIDAD-POR-DISENO'],
+  'email-security': ['FUNDAMENTOS-EMAIL', 'GATEWAYS-Y-FILTROS', 'ANALISIS-PHISHING'],
   'social-engineering': ['FUNDAMENTOS-PHISHING', 'PRETEXTING-OSINT'],
   'business-continuity': ['BACKUPS', 'CONTINUIDAD-DRP'],
   cripto: ['FUNDAMENTOS-CRIPTOGRAFIA', 'HASHING-Y-PASSWORDS', 'PKI-Y-TLS'],
@@ -76,6 +97,7 @@ export const PAGE_ORDER = {
   'red-team': ['METODOLOGIA-ETICA', 'RECONOCIMIENTO-ENUMERACION', 'REPORTE-REMEDIACION'],
   playbooks: ['CUENTA-COMPROMETIDA', 'PHISHING', 'SERVIDOR-EXPUESTO', 'MALWARE-ENDPOINT', 'FUGA-DATOS'],
   empleabilidad: ['RUTA-TRABAJO', 'RUTAS-POR-ROL', 'EMPLEO-READY', 'PROYECTOS-PORTAFOLIO', 'MAPA-DE-SKILLS', 'CV-LINKEDIN', 'ENTREVISTAS', 'CHECKLIST-APLICAR'],
+  laboratorios: ['HOME-LAB', 'LAB-WEB-JUICE-SHOP', 'LAB-SOC-WAZUH'],
   recursos: [
     'COMO-USAR-ESTA-GUIA',
     'ROADMAP-90-DIAS',
@@ -126,6 +148,7 @@ export const STUDY_ORDER = [
   'Database Security',
   'Red Team',
   'Playbooks',
+  'Laboratorios',
   'Empleabilidad',
   'Recursos',
   'Cultura Geek',
@@ -304,6 +327,7 @@ function getEditorialMeta(data, inferredLevel) {
     updated: data.updated || null,
     reviewed: data.reviewed || null,
     reviewedAgainst: data.reviewed_against || null,
+    description: data.description || null,
   };
 }
 
@@ -328,7 +352,7 @@ export function getContentStructure() {
       isRoot: true,
       ...getEditorialMeta(data, inferredLevel),
       searchText: createSearchText(content),
-      excerpt: createExcerpt(content),
+      excerpt: data.description || createExcerpt(content),
     });
   }
 
@@ -354,7 +378,7 @@ export function getContentStructure() {
         isRoot: false,
         ...getEditorialMeta(data, inferredLevel),
         searchText: createSearchText(content),
-        excerpt: createExcerpt(content),
+        excerpt: data.description || createExcerpt(content),
       };
     });
 
@@ -376,6 +400,51 @@ export function getContentStructure() {
   });
 
   return structure;
+}
+
+// Pick related guides: explicit frontmatter first, then same folder, then same area.
+export function getRelatedGuides(structure, { currentSlug = [], folder = '', related = [], limit = 3 } = {}) {
+  const currentKey = currentSlug.join('/').toLowerCase();
+  const pages = structure.flatMap((category) =>
+    category.pages.map((page) => ({
+      ...page,
+      folder: category.folder,
+      category: category.category,
+    }))
+  );
+  const bySlug = new Map(pages.map((page) => [page.slug.join('/').toLowerCase(), page]));
+  const picked = [];
+  const seen = new Set([currentKey]);
+
+  const add = (page) => {
+    if (!page || picked.length >= limit) return;
+    const key = page.slug.join('/').toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    picked.push(page);
+  };
+
+  for (const item of Array.isArray(related) ? related : []) {
+    const key = String(item).replace(/^\/+|\/+$/g, '').toLowerCase();
+    add(bySlug.get(key));
+  }
+
+  if (picked.length < limit) {
+    pages.filter((page) => page.folder === folder).forEach(add);
+  }
+
+  if (picked.length < limit && folder) {
+    const area = getAreaForFolder(folder);
+    if (area) {
+      for (const areaFolder of area.folders) {
+        pages.filter((page) => page.folder === areaFolder).forEach(add);
+      }
+    }
+  }
+
+  if (picked.length < limit) pages.forEach(add);
+
+  return picked.slice(0, limit);
 }
 
 // Read content of a specific markdown file by its slug path

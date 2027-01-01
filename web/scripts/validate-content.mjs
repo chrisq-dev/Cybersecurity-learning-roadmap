@@ -42,6 +42,11 @@ const files = walk(ROOT);
 const registeredFiles = new Set(
   Object.entries(PAGE_ORDER).flatMap(([folder, names]) => names.map((name) => `${folder}/${name}.md`))
 );
+const registeredSlugs = new Set(
+  Object.entries(PAGE_ORDER).flatMap(([folder, names]) =>
+    names.map((name) => `${folder ? `${folder}/` : ""}${name}`.toLowerCase())
+  )
+);
 const inicioContent = fs.readFileSync(path.join(ROOT, "INICIO-AQUI.md"), "utf8");
 const seenTitles = new Map();
 const seenSlugs = new Map();
@@ -74,6 +79,43 @@ for (const file of files) {
   if (data.reviewed && String(data.reviewed) > today) errors.push(`${relative}: reviewed está en el futuro`);
   if (data.reviewed && !data.reviewed_against) errors.push(`${relative}: reviewed requiere reviewed_against`);
   if (data.reviewed && !Array.isArray(data.official_sources)) errors.push(`${relative}: un artículo revisado requiere official_sources`);
+
+  if (data.description !== undefined) {
+    if (typeof data.description !== "string") {
+      errors.push(`${relative}: description debe ser texto`);
+    } else {
+      const length = data.description.trim().length;
+      if (length < 70 || length > 160) {
+        warnings.push(`${relative}: description tiene ${length} caracteres (se recomiendan entre 70 y 160)`);
+      }
+    }
+  }
+
+  const currentSlug = relative.replace(/\.md$/i, "").toLowerCase();
+  if (data.related !== undefined) {
+    if (!Array.isArray(data.related)) {
+      errors.push(`${relative}: related debe ser una lista de slugs`);
+    } else {
+      const seenRelated = new Set();
+      for (const item of data.related) {
+        if (typeof item !== "string" || !item.trim()) {
+          errors.push(`${relative}: related contiene un slug inválido`);
+          continue;
+        }
+        const target = item.trim().replace(/^\/+|\/+$/g, "").toLowerCase().replace(/\.md$/i, "");
+        if (!registeredSlugs.has(target)) {
+          errors.push(`${relative}: related apunta a un slug inexistente (${item})`);
+        }
+        if (target === currentSlug) {
+          errors.push(`${relative}: related no puede apuntar a la misma guía`);
+        }
+        if (seenRelated.has(target)) {
+          warnings.push(`${relative}: related repite el slug ${item}`);
+        }
+        seenRelated.add(target);
+      }
+    }
+  }
 
   for (const source of data.official_sources || []) {
     if (!source?.title || !source?.url?.startsWith("https://")) errors.push(`${relative}: official_sources contiene una referencia inválida`);
